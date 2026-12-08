@@ -1,0 +1,5 @@
+# Only for indobert/train_indobert.py; Google Colab already has all of these.
+torch>=2.1
+transformers>=4.40
+pandas>=2.0
+scikit-learn>=1.4
