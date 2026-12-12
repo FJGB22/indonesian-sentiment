@@ -1,0 +1,49 @@
+{
+  "model": "indobenchmark/indobert-base-p1",
+  "device": "Tesla T4",
+  "hyperparameters": {
+    "model": "indobenchmark/indobert-base-p1",
+    "epochs": 4,
+    "lr": 2e-05,
+    "batch_size": 16,
+    "max_len": 128,
+    "seed": 42,
+    "limit": 0
+  },
+  "data": {
+    "train_in": 11000,
+    "valid_in": 1260,
+    "test": 500,
+    "train_duplicates": 67,
+    "train_in_valid_or_test": 14,
+    "train": 10919,
+    "valid": 1260
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3131238284873971,
+      "valid_macro_f1": 0.886228870047459
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.14144402593875366,
+      "valid_macro_f1": 0.8979828600760941
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.06464478823388374,
+      "valid_macro_f1": 0.9102505636047323
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0275939016020942,
+      "valid_macro_f1": 0.9140179754748438
+    }
+  ],
+  "best_epoch": 4,
+  "best_valid_macro_f1": 0.9140179754748438,
+  "train_minutes": 12.1,
+  "test_ms_per_text": 3.75,
+  "cpu_ms_per_text": 135.34
+}

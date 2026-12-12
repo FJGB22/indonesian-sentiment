@@ -95,14 +95,24 @@ def main() -> None:
 
     set_seed(args.seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if device.type == "cpu" and not args.limit:
+        # A full run on CPU takes hours; most likely the Colab runtime has no GPU selected.
+        sys.exit("No GPU found. In Colab: Runtime > Change runtime type > T4 GPU, then rerun.")
     train, valid, test, counts = load(args.data)
     if args.limit:
         train = train.sample(args.limit, random_state=args.seed)
 
     tokenizer = AutoTokenizer.from_pretrained(args.model)
+    # The IndoBERT checkpoint carries a 5-label map from pre-training; naming our three labels
+    # replaces it, so the new classifier head has exactly three outputs.
     model = AutoModelForSequenceClassification.from_pretrained(
-        args.model, num_labels=len(LABELS)
+        args.model,
+        num_labels=len(LABELS),
+        id2label=dict(enumerate(LABELS)),
+        label2id=LABEL_ID,
     ).to(device)
+    if model.config.num_labels != len(LABELS):
+        raise RuntimeError(f"model has {model.config.num_labels} outputs, expected {len(LABELS)}")
     train_dl = batches(tokenizer, train, args.max_len, args.batch_size, shuffle=True)
     valid_dl = batches(tokenizer, valid, args.max_len, 64, shuffle=False)
     test_dl = batches(tokenizer, test, args.max_len, 64, shuffle=False)

@@ -1,0 +1,501 @@
+text,label,pred,p_negative,p_neutral,p_positive
+"kemarin gue datang ke tempat makan baru yang ada di dago atas . gue kira makanan nya enak karena harga nya mahal . ternyata , boro-boro . tidak mau lagi deh ke tempat itu . sudah mana tempat nya juga tidak nyaman banget , terlalu sempit .",negative,negative,0.9990458,0.00026127824,0.0006928611
+"kayak nya sih gue tidak akan mau balik lagi ke tempat itu . gila , ya , gue enggak ngerti kenapa tempat nya dibiarkan panas . sudah begitu kotor pula . kalau panas kepanasan , kalau hujan kehujanan . harus nya sih tidak ada restoran yang kayak gitu . tidak tahu deh apa yang mereka jual .",negative,negative,0.9992016,0.0002842429,0.00051420135
+"kalau dipikir-pikir , sebenarnya tidak ada yang bisa dibanggakan dari jokowi . pertama , dia tidak bisa nepatin janji . kedua , kerjaan nya selalu pencitraan . ketiga , dia tidak pro rakyat . sudahlah . ku sudah terlanjur kecewa .",negative,negative,0.99923146,0.00026310602,0.0005053579
+"ini pertama kalinya gua ke bank buat ngurusin pembuatan rekening baru . nama nya juga orang pertama kali ya baru ke bank , gua kena semprot . kelihatan banget pelayanan pelanggan - nya tidak suka gua banyak bertanya . amit-amit . padahal itu kan tugas mereka buat melayangkan gua !",negative,negative,0.9993098,0.00027266625,0.00041758595
+"waktu sampai dengan gue pernah disuruh ibu latihan karate . kata nya biar gue bisa melawan penjahat kalau ada laki-laki iseng , tapi di hari pertama latihan , kaki gue langsung cedera . jadilah sekarang trauma dan tidak mau sekali-sekali buat latihan karate lagi .",negative,negative,0.999401,0.00028401616,0.00031498887
+pelayanan di hotel salak bogor tidak sebagus yang gue membayangkan . fasilitas nya juga biasa banget padahal kata nya hotel bintang lima . hm . kecewa . kayak nya sih nanti-nanti tidak mau ke sana lagi .,negative,negative,0.99939525,0.0002544147,0.00035036184
+ada apa dengan young lex ? kenapa dia harus mengirim hal-hal tidak berfaedah kayak gitu . merusak moral banget sumpah !,negative,negative,0.99950683,0.0002328748,0.00026028586
+"gue pesimis sama manusia , terutama dalam ngurusin sampah . sudah berapa banyak hewan-hewan laut jadi korban gara-gara kita buang sampah ke laut . tidak tega gue liat nya . kadang tidak mengerti juga sebenarnya pemimpin-pemimpin yang ada itu pada mikirin enggak sih urusan penting kayak gini . he .",negative,negative,0.99920636,0.00034727153,0.0004464118
+saya kecewa karena pengeditan biodata penumpang dilakukan by sistem tanpa konfirmasi dan solusi permasalahan nya pun dianggap sepele karena dibiarkan begitu saja sedang pelayanan pelanggan yang sudah berkali-berkali dihubungi pun hanya seperti mengulur waktu . sampai detik ini belum ada solusi untuk masalah saya yang kesalahan nya sendiri bukan dari pihak saya .,negative,negative,0.99949265,0.00025273624,0.0002545871
+"saya hari ini melakukan pemesanan dan tiket saya tidak kunjung saya terima . padahal saya sudah menelpon pelayanan pelanggan , sudah mengirimkan email dengan bukti transfer tapi respon nya sangat lambat dan tidak jelas .",negative,negative,0.99937797,0.0003043566,0.00031756045
+"sangat merugikan , saya sudah memesan dan membayar tetapi e - tiket tidak ada juga , padahal bukti pembayaran sudah jelas , sudah menelepon pelayanan pelanggan berkali kali dan tidak ada solusi nya , pulsa sudah habis ratusan ribu , saya meminta kembalikan uang juga sangat lama proses nya , sangat merugikan pengguna , banyak kerugian uang transport , waktu , penginapan dll.",negative,negative,0.99936444,0.00026746976,0.00036808467
+saya itu memesan tiket dot com . sudah dibayar email belum ada balasan . bukti pembayaran sudah saya kirim by email . saya masukkan data balasan nya pemesanan kadaluarsa terus . akhirnya saya beli lagi langsung ke loket . saya minta uang kembali masih menunggu 3 - 14 hari . ambil saja uang tiket nya tidak apa-apa . sedih saya download aplikasi ini .,negative,negative,0.99934417,0.00035816568,0.00029776775
+"saya sudah bayar tetapi etiket tidak dikirim malah kadaluwarsa , diminta struk pembayaran saya sudah tidak punya hanya sms banking . tetapi tetap saja tidak digubris dari pelayanan pelanggan - nya . sudah email dan telepon berkali-berkali tetap tidak ada hasil . sangat mengecewakan .",negative,negative,0.99942243,0.00026325995,0.0003142614
+"saya mesan tiket tapi tidak dikonformasi dan proses pengembalian uang yang tidak jelas dan belum ada sampai sekarang , pelayanan nya yang sangat buruk dan saran saya jangan pesan di sini , sangat mengecewakan .",negative,negative,0.99943906,0.00024121982,0.0003196869
+"sangat kecewa dengan aplikasi ini , sudah ditransfer tetapi etiket tidak dikirim saya coba telepon call centre seharian tetapi sibuk terus call genre nya , mending pakai traveloka adalah untuk pesanan selanjutnya .",negative,negative,0.9994808,0.00025589069,0.00026330573
+melihat komen nya 90 % negatif jadi pikir-pikir buat mencari tiket kereta di sini . mending aplikasi yang lain saja yang sudah terbukti bagus bertahun-bertahun .,negative,negative,0.9993598,0.00034849826,0.00029174544
+aplikasi tukang bohong . promo gratis makan tidak terjadi . komplain ke pelayanan pelanggan dengan email tidak ditanggapi . komplain by phone hanya dicatat saja tidak ada tindak lanjut . sangat tidak direkomendasikan untuk siapa pun .,negative,negative,0.99930346,0.00027125128,0.00042526444
+kata nya dapat promo 100 ribu . tapi setelah di bayar di atm - nya ternyata harga normal . sudah saya kirim email tapi tidak ada balasan . mengecewakan .,negative,negative,0.9772389,0.0012278327,0.021533256
+"saya sudah bayar untuk hotel tapi etiket tidak terbit , saya sudah kirim email bukti pembayaran nya tapi tetap tidak ada mengikuti naik - nya . sampai hari h mau cek - in ini . sudah menghubungi bolak balik pelayanan pelanggan sama saja ngulang-ngulang informasi dari awal . dijanjikan akan ditelpon tapi tidak dihubungi juga sampai sekarang . saya mau laporkan polisi . menyebalkan .",negative,negative,0.9994123,0.00032814313,0.0002596437
+"saya kecewa karena saya sudah transfer dan belum dikonfirmasi saya telepon malah pelanggan sibuk terus , aduh kecewa nih gue .",negative,negative,0.9995388,0.00025125858,0.00020989336
+saya sudah transfer ratusan ribu dan sesuai nominal transfer . tapi tiket belum muncul juga . harus diwaspadai ini aplikasi ini . bahaya .,negative,negative,0.9994716,0.00032414703,0.00020426935
+"pelayanan pelanggan tidak respon , komentar disuruh email , email saya tidak ditanggapi , sudah beberapa hari yang lalu , sampai sekarang tidak ada respon . menyusahkan saja .",negative,negative,0.9994815,0.00026873665,0.0002498452
+tolong untuk pelayana nya diperjelas ya . sudah pesan tiket sudah dibayar tetapi dengan alasan bank bermasalah dan tidak ada pertanggungjawaban untuk memulangkan uang saja harus sampai ditelpon lagi . dikirim by email untuk komponen tidak direspon . kecewa .,negative,negative,0.999225,0.0003349387,0.00044001362
+"luar biasa kecewa sangat dengan aplikasi ini , saya sudah hubungi pusat panggilan untuk cek pemesanan saya karena saya sudah bayar dan tidak muncul e - tiket nya , bahkan saya sudah kirim bukti transaksi nya ke e-mail , hingga saat ini tidak ada pihak pusat panggilan yang menghubungi , kecewa .",negative,negative,0.99945587,0.00027871504,0.00026551232
+"sangat mengecewakan , saya pesan tiket dan sudah saya bayar , padahal waktu itu belum kadaluarsa pas saya transfer , tapi sampai sekarang belum dikasih kode bokong nya , malah dikasih notifikasi sudah kadaluarsa , lalu uang nya lari nya ke mana , pas saya hubungi lewat email hanya ditanggapi sekali saja .",negative,negative,0.99950993,0.0002602008,0.0002297975
+tolong jangan order tiket pakai aplikasi ini kalau tidak mau kecewa . benci banget . sudah transfer etiket tidak dikirim-kirim malah pesanan dibatalkan . telpon pelayanan pelanggan juga tidak diangkat . di-email tidak dibalas .,negative,negative,0.99940443,0.00030750196,0.00028811913
+saya pesan tiket pesawat dan sudah melakukan pembayaran sesuai instruksi namun sudah lebih dari 4 jam belum ada terbit e - tiket malahan status pesanan saya malah jadi pemesanan kadaluarsa . komplain sudah saya lakukan melalui email dan telpon pelayanan pelanggan sampai sekarang belum ada penyelesaian yang berarti . ini sangat merugikan .,negative,negative,0.99947673,0.0002684034,0.0002548602
+"saya pesan ticket sampai sekarang tidak ada konformasi nya . uang sudah ditransfer , kalau seperti itu kembalikan uang nya , tai sekali , telepon pusat panggilan habis pulsa hampir 200 . tidak ada . kembalikan uang saya . jangan pernah kalian pesan tiket di sini . menyesal",negative,negative,0.999469,0.00026606966,0.00026497373
+pembayaran sudah dilakukan tetapi e - tiket tidak dikirim-dikirim malah dipesan diblang kadaluarsa . titip cs nya berkali-berkali jwaban nya tidak ada yang membantu dan tidak sinkron semua . sampai sekarang belum jelas pengembalian uang ataupun penggantian tiket . disarankan tidak usah memakai aplikasi ini .,negative,negative,0.9992588,0.00036542336,0.00037573132
+"sangat mengecewakan ! di mana kalau pesan tiket sudah dibayar sudah dikasih bukti transfer itu langsung dikasih nomor e - tiket nya . ini kok tidak ada konfirmasi apa , sudah mendekati hari h tiba pesanan kadaluarsa . pelayanan sangat buruk ! pelayanan pelanggan - nya juga tidak sopan . segera kembalikan uang pengembalian dana tiket saya !",negative,negative,0.9994081,0.00025424044,0.00033760013
+"saya sudah komplain dengan berbagai cara tapi sangat tidak mengenakkan , selain lama respon tetapi juga tidak ditanggapi . saya sudah transfer uang dan sudah saya kirim tanda bukti nya tapi sampai saat ini tidak ada kejelasan sama sekali . saya merasa tertipu .",negative,negative,0.9993693,0.00026235776,0.00036831468
+"saya hilang 2.5 juta dari apa ini karena , terjadi eror saat melanjutkan pembayaran yang terpending menyebabkan isi-isi data penumpang dan terjadi kesalahan flight . kecewa sekali dengan fasilitas yang ada .",negative,negative,0.9994873,0.00025678173,0.00025597974
+"sudah melakukan pembayaran tetapi tiket ada , bukti transfer sudah dilampirkan ke email dengan alasan uang belum diterima , ini niat jualan apa mau mengambil uang orang ? tidak lagi-lagi beli tiket di tiket.com , sumpah asli tipu dan produk sampah",negative,negative,0.999537,0.00026707852,0.0001959966
+saya baru saja mengalami pesan tiket lewat ini aplikasi penipu . sudah transfer uang . tapi belum ada balasan . dan tidak ada respon . jangan pernah pakai aplikasi tak nii .,negative,negative,0.9994567,0.00033737905,0.0002058941
+biasanya pesan tiket pesawat lancar-lancar saja . terakhir beli tiket kereta eksekutif untuk 6 orang sudah ditransfer sebelum waktu berakhir tetapi cek order pemesanan kadaluarsa . menyebalkan !,negative,negative,0.99952126,0.00025730525,0.00022154335
+"proses pengembalian dana lama . sudah dibayar tapi kode pesan tidak dapat . pelayanan kurang , telepon ke pelayanan pelanggan pakai pulsa yang banyak . tidak mau pesan lagi di sini",negative,negative,0.9990096,0.00066337944,0.00032705537
+"e - tiket belum diterima padahal uang nya sudah ditransfer . pas mau konfirmasi ke pelayanan pelanggan tidak pernah direspons , e-mail juga tidak dijawab . mantap ! bikin kecewa saja bisa nya !",negative,negative,0.9994222,0.00023652652,0.00034131063
+saya sudah berhasil transaksi sesuai nominal tagihan . dan sampai saat ini belum dapat etiket . ini pelayanan yang sangat buruk dan menjengkelkan . sudah email beberapa kali tapi tidak ada respon . pelayanan pelanggan nya yang super duper lemah otak . kalau kode pesan tidak juga dikirim . pokokanyak duit saya harus kembali .,negative,negative,0.9993375,0.00027407566,0.00038835328
+"tidak bisa menggunakan kode promo di aplikasi android , telpon ke pelayanan pelanggan bilang nya tidak ada solusi nya . oke uninstall dan tidak rekomendasi !",negative,negative,0.9992963,0.00033837784,0.00036522487
+"menyesal pesan tiket pesawat di tiket.com sudah di transfer dibilang transaksi kedaluarsa , pulsa habis banyak untuk telpon pelayanan pelanggan .",negative,negative,0.99955016,0.00025912514,0.00019065898
+"di saat saya salah pembelian , pengembalian uang cuma 50 %, itu tidak masalah abang saya . tetapi sudah 2 bulan belum ada juga pengembalian nya , tiket.com tidak bisa dipercaya .",negative,negative,0.99925905,0.0003523129,0.0003885352
+sangat kecewa dengan pelayanan nya saya sudah transfer tapi sampai sekarang belum ada konfirmasi padahal sudah kirim bukti transfer dan sudah telpon ke cs nya .,negative,negative,0.99954116,0.0002445206,0.000214301
+saya kecewa sama aplikasi ini padahal cek - in-nya jam 19.30 . malahan saya ketinggal pesawat . kembalikan uang saya .,negative,negative,0.99955803,0.0002487661,0.00019314428
+tiket kadaluarsa padahal sudah bayar . kacau . mengganggu waktu dan rencana saya . sistem nya tidak bagus . pelayanan pelanggan - nya tidak professional . kalau tidak mau kerja suruh jangan kerja .,negative,negative,0.9993463,0.0002653658,0.00038827246
+maaf ya saya uninstall . saya kecewa karena sudah melakukan pembayaran tetapi tidak dikonfirmasi . saya sudah komplain via email tetapi respon nya sangat lambat .,negative,negative,0.99940383,0.00025476338,0.00034143165
+serem melihat pengalaman yang sudah pesan di sini . mending uninstal saja . aplikasi abal-abal ini . mending pakai burung biru saja . jelas ...... !!,negative,negative,0.9993949,0.00032950306,0.00027561485
+minta dikembalikan karena permasalahan bencana alam tapi tidak ada respon baik dari pelanggan nya . sangat mengecewakan .,negative,negative,0.9995121,0.00022986022,0.00025804943
+aplikasi tipu . sialan . mengembalikan duit gua . gua minta prtnggungjawaban susah sekali sialan . menyebalkan .,negative,negative,0.99950707,0.00025599825,0.00023690963
+"saya kemarin batalkan tiket pesawat karena salah ordrer , kami sudah minta dikembalikan dan dapat balasan baru diproses . tapi kenapa proses lama tidak seperti traveloka saat itu langsung dikembalikan , pelayanan pelanggan pun telepon nya tarif mahal . ini sudah lebih tiga hari setelah saya baca ternyata banyak pelanggan yang dibuat kecewa .",negative,negative,0.99943084,0.00026605546,0.00030307737
+tolong ya dana pengembalian dana saya ini sudah berbulan bulan saya email berkali kali tidak dibalas masalah nya ini bukan ratusan ribu atau satu dua jutaan ! sama sekali tidak bertanggung jawab dan sangat mengecewakan,negative,negative,0.9994648,0.00022730263,0.00030787176
+saya melakukan pemesanan dan sudah transfer tapi etiket belum juga masuk . dana saya juga belum ditransfer . bahkan layanan live obrolan - nya tidak ada . menyebalkan .,negative,negative,0.9951042,0.0006980594,0.004197637
+"sebelumnya saya senang sekali menggunakan aplikasi ini , tetapi sekarang agak kecewa kenapa diminta update dan karena belum diupdate aplikasi tidak dapat dijalankan . pertanyaan saya update terbaru ini kenapa minta izin akses ke kontak dan telpon ? ini membuat konsumen tidak nyaman .",negative,negative,0.99914217,0.00030354224,0.000554281
+"sudah hampir 3 bulan ini , pengembalian dana dana tidak balik , 2 kali dapat notifikasi email berisi pengembalian dana dana sudah dikembalikan , tapi kenyataan tidak ada dana yang masuk ke rekening saya . dua kali juga suruh upload mutasi rekening , telpon pelayanan pelanggan cuma bilang mengikuti naik saja sampai sekarang dana tidak balik .",negative,negative,0.99831945,0.0013647204,0.00031580176
+"sangat jelek pelayanan nya , saya transfer kelebihan 1000 saja tidak dikasih tiket pesan . dan proses pengembalian dana nya lama banget sedangkan saya harus beli tiket baru lagi karena orang tua saya sakit , tapi tidak ada kebijakan nya malah disuruh tunggu 3 hari , jelek sekali !",negative,negative,0.99947196,0.00022658615,0.00030142258
+"terminal nya tidak ditulis tahu dari mana , saya kontak tidak ada balasan , mending aplikasi sebelah lebih oke , baru sekali coba sudah kayak gini kesan nya . tidak asik .",negative,negative,0.99923813,0.00032334056,0.00043862488
+"kami meyewa 2 kamar sangat kecewa dengan fasilitas yang didapat , mulai dari ac yang tidak berfungsi dengan baik , alat cukur di 2 kamar yang tidak layak pakai sampai dapat apel yang busuk di evening coctail .",negative,negative,0.9995029,0.00022430618,0.00027267783
+"gue merasa dirugikan banget sih ini . harga miyako dispenser yang dp 200 kualitas nya sama kayak profesional meja dispenser sanex 2102 . ini tidak tahu gue saja yang mengalahkan atau bagaimana . tapi yang pasti , cold sama hot nya tidak berfungsi .",negative,negative,0.9994135,0.000259836,0.00032670522
+bicara kemiskinan tetapi hidup dengan kemewahan . bicara kesenjangan tetapi harta triliunan . bicara cinta nkri tetapi ngemplang pajak . bicara kelaparan tetapi tidak bisa tahan lapar . aneh .,negative,negative,0.9993461,0.00030564037,0.0003482589
+bicara kedamaian tetapi suka bikin gaduh . bicara lawan isu bohong tetapi suka bicara ngawur . yang kayak begini tidak pantas dipercaya jadi pemimpin .,negative,negative,0.99938536,0.0002805672,0.00033408508
+buat kamu yang ke wattpad hanya buat mereport author yang bikin ff bxb . mending cari kerjaan yang lebih berfaedah daripada menganjurkan karya orang . membayangkan semua ide yang dibikin capek-capek hilang gara-gara orang yang gemar mereport karya orang lain . kalau gasuka bab ya enggak usah lihat .,negative,negative,0.99924433,0.00038451527,0.00037118886
+"betul . era sebelum perbedaan politik suatu hal yang biasa . media sosial damai . sejak jokowi nyapres , pendukung-pendukung nya suka cari ribut ke yang berbeda . contoh , di pilgub dki kami ikut ulama , dibilang radikal intoleran . jangan bawa-bawa agama dan ulama . sekarang ya dengan jadi cawapres , yang tidak pilih dibilang anti ulama . hadeuh . pusing .",negative,negative,0.9991055,0.00040010168,0.00049437257
+suka kesal dengan kpopers yang mukulin pangsek sumpah saya kesal banget sama kalian saya dukung yanglek karena dia satu satu nya rapper yang muka nya seperti lipatan kulit badak . kenapa kalian tidak mengajak saya dan tidak dimatikan sekalian atau direndam pakai rinso biar bening . gue kan benci banget sama dia .,negative,negative,0.99943715,0.0002323712,0.0003304702
+"entah kenapa saya tidak suka melihat cara politisi mengemis suara dengan mengorbankan kemuliaan ulama . kalau alim yang punya track record di partai sih tidak masalah , ini kiai dengan ruf , sudah setua itu , harus lagi menerima caci maki dan tekanan . terlalu kejam saya rasa . kejam banget malah .",negative,negative,0.99928564,0.00031350568,0.00040086437
+"gua enggak suka cara pelatih timnas u16 yang melarang pemain nya diwawancara sama teman-teman media . di luar sana , justru pemain muda diajari public speaking baik di depan media maupun di depan rakyat . harus nya pelatih atau manager cukup membatasi apa yang tidak boleh dishare ke media .",negative,negative,0.99914443,0.0004771925,0.00037842875
+"takdir politik ahy belum bisa ikut kontestasi pilpres 2019 - 2024 . walaupun ahy legowo , kami tetap kecewa .",negative,negative,0.99942553,0.00038585335,0.00018862494
+"yang mengira politik itu cuma soal dukung partai , tokoh atau kepentingan nya saja , pasti kemarin dan hari ini kecewa ketika ekspektasi nya tidak terpenuhi . politik itu sarana mewujudkan amanat pembukaan uud 1945 untuk bangsa ini . tokoh partai itu cuma alat saja .",negative,negative,0.99945086,0.00027882133,0.00027036975
+saya kecewa sama waktu beliau berhentikan sebagai mendikbud . setelah saya tahu bagaimana kinerja nya baru paham mengapa dia diberhentikan . sekarang pun begitu . keputusan yang diambil jokowi pasti beralasan termasuk pemilihan wapres .,negative,negative,0.99942434,0.00025384407,0.0003217789
+"udahlah kecewa jakarta dapet nya anies - sandi , terus gue harus kecewa dua kali dengan dapat prabowo - sandi lagi ? ogah amat .",negative,negative,0.99939525,0.0003148411,0.00028982788
+"kecewa berat kepada pihak stasiun tv yang mengacak siaran nya karena rakyat jelata seperti kami tidak bisa melihat timnas u23 bermain . percuma kita tuan rumah kalau rakyat indonesia sendiri tidak bisa melihat di tv , salam buat pihak yang terkait semoga kalian semua puas .",negative,negative,0.9993012,0.00037172931,0.00032712054
+pak kami orang kampung yang khusus orang sumatera pedalaman . kami sangat kecewa dengan hal penyiaran asian games . sebenarnya regulasi bisa diubah karena ini wilayah indonesia jadi apa pun yang berada diindonesia harus mengikutkan perintah dari saya,negative,negative,0.9994771,0.00024507268,0.0002778497
+dukungan untuk asian games terbatas . ini status satu kampung aku yang merasa kecewa . ri nahrawi,negative,negative,0.9993913,0.00041475813,0.00019392393
+"tugas tv sctv itu untuk menghibur rakyat indonesia , bukan malah membuat rakyat indonesia kecewa , jangan selalu uang yang kalian pikirkan pak .",negative,negative,0.99950325,0.0002461134,0.00025057487
+"kami warga khusus sumatera , kalimantan , dan papua sangat kecewa dengan cara penyiaran asian games cabor sepak bola . jangan bagikan alasan bahwa itu adalah aturan dari oympic bila bola . itu adalah alasan basi memang kami bodoh apa !",negative,negative,0.9995314,0.00023376902,0.00023485099
+"sebagai resmi broadcast , saya merasa kecewa dengan karena selain siaran yang di acak , iklan pop naik yang menutupi layar , juga tidak menayangkan pertandingan lainn nya . bahkan , menjelang asian games masih banyak sinetron reguler daripada tayangan asian games .",negative,negative,0.9994253,0.00030733127,0.00026737305
+"rakyat indonesia lebih kecewa , ini bukan settingan kayak sinetron . ini asli , rakyat indonesia kecewa tidak bisa nonton asian games . ingat , sctv bisa menjadi besar sekarang karena rakyat indonesia bukan india . atau sinetron tidak jelas .",negative,negative,0.9994104,0.00030140489,0.00028815382
+saya secara pribadi tetap tidak setuju dengan semua jenis ajakan . apalagi untuk timnas yang main . kalau liga-liga top eropa apa yang lain silakan saya tidak menonton juga tidak mengapa . tapi ini timnas . kita tetap meminta ta pak dan pak nahrawi,negative,negative,0.99545455,0.0021194085,0.002426041
+"saya tidak peduli milo dan kokokrunch duo lebih mahal / murah mana , anak saya kecewa sarapan tidak sesuai keinginan nya",negative,negative,0.99945086,0.00024566436,0.00030342443
+"saya sebagai aktifis pecinta beruang indonesia apbi , dengan ini merasa kecewa kepada pt nestle . kenapa iklan nya sangat menipu .",negative,negative,0.9995578,0.00022541368,0.00021677947
+kecewa sama promo yang diadakan id dan sepertinya setengah-setengah sekali kasih promo ivoucher 50 ribu tiap beli 5box dancow 1 800 gr . huft . harus nya tidak usah kasih promo kalau tidak niat .,negative,negative,0.9994869,0.00025286473,0.00026027125
+aku kecewa . tadi pergi kfc dapat wedges macam tidak niat dibuat nya . sudah begitu memberi mayones nya berantakan banget .,negative,negative,0.99951255,0.00022771751,0.000259726
+kfc chizza apa banget . tidak jelas rasanya . rasanya ingin buntut kfc buat mengembalikan uang gue . kecewa .,negative,negative,0.999474,0.00023756355,0.00028843363
+"aku belajar satu perkara tentang pengharapan . kalau kita berharap pada tuhan , memang tak akan kecewa . kalau kita berharap pd kfc , barulah kecewa sangat .",negative,negative,0.9989579,0.00051128835,0.0005309153
+"itu tadi saya cancel , soal nya kantor saya juga sudah tutup . semoga tidak kejadian seperti ini lagi , karena selama saya order di pd baru pertama kali menemukan hal yang seperti ini , kecewa sih .",negative,negative,0.9994399,0.0002725395,0.0002875408
+dari sejujur nya saya sangat kecewa dengan kenyataan dari menangguhkan dengan alasan masalah kewangan berpunca dari kerajaan lama . cari la solusi baru bukan tangguh dan tanding jari . bagaimana nasib kami yang kurang mampu untuk memiliki sarjana dan pd ? kena korek duit tabung ?,negative,negative,0.9994216,0.0002467673,0.0003317281
+gue paling suka cebong pada mengawal . ketua kpk ? wkwkkwk ahok mengurus laporan keuangan saja amburadul . tidak pernah dapat wtp . 5 tahun bos . sudahlah saya sudah terlanjur kecewa dengan dia .,negative,negative,0.9994143,0.00022737592,0.00035833125
+"saya sih tidak suka tsb tapi dengan diperiksa nya atas laporan lama ini bukti nyata bahwa kpk itu alat politik , alat penguasa . bubarkan saja !",negative,negative,0.99934083,0.0003057064,0.00035340886
+"kenapa saya tidak suka sama elit-elit pks yang sekarang ? karena elit-elit yang sekarang adalah yang ngumpet di bawah meja saat elit-elit terdahulu zaman am berdarah2 pertahankan pks dari badai kpk . giliran mereka berkuasa , elit am malah disingkirkan .",negative,negative,0.9992938,0.00035793372,0.00034821912
+ini orang suka banget pidato sama . resmikan acara . tidak suka kerja . si wakil nya cuma cengeh-cengehan disamping . benar-benar badut,negative,negative,0.9992729,0.00034470274,0.0003824322
+charger masih benar buat telepon genggam lain . cuma sama xiao mi saya suka tidak cocok . yang saya bawa tiap hari lebih cocok . padahal charger asus . malah charger ori xiaomi nya tidak enak,negative,negative,0.9994229,0.00028131346,0.00029584227
+"dulu aku sempat pengin ganti handphone juga . pertimbangan ku itu oppo f5 , vivo v7 , sama xiaomi mi a1 . mereka bertiga dari spesifikasi dan harga mirip mirip . tapi terus aku eliminasi xiaomi mi a1 , karena dia slot nya hybrid . aku tidak suka .",negative,negative,0.99908686,0.00031774509,0.0005954046
+"menyesal tidak sih ganti handphone , dari iphone 7 ke samsung s8 ?: hmm , 75 % menyesal . kurang enak buat pakai s8 , dari segi camera lebih suka ip7 , dari segi performa juga ip7 , batre juga tidak beda jauh banget . lalu , s8 ini juga agak sering melar , padahal cuma buka instagram saja . ckck",negative,negative,0.9992488,0.00033560663,0.00041560482
+ada yang pakai samsung a8 tidak ? dan suara nya suka mati-mati begitu kalau tidak pakai headset . misalnya setel musik nanti sura nya kedengaran nya kayak pause2 1 detik begitu padahal masih jalan . agak sering itu aku . sebel deh .,negative,negative,0.9993494,0.0002917758,0.0003588671
+saya sangat kecewa dengan pihak sales promotion toyota . saya menang hadiah samsung gear sport tetapi di kasih nya gear s2 yang jelas-jelas harga beda jauh . nama nya satria after sales promotion dia bilang sudah bersyukur saja nama nya juga hadiahlah kok begitu .,negative,negative,0.9993538,0.0002603731,0.00038575855
+id my s8 eror . lagi . hang . atau apapun nama nya . selama 3 jam lebih ? kirain cuma hang biasa selama 1 atau 2 menit but ini adalah crazy . kecewa parah pokok nya .,negative,negative,0.9994616,0.00026919402,0.000269288
+"kecewa sama iphone8 , kalah politik dengan samsung .. saat nya hijrah ke samsung iphone 8 iphone x",negative,negative,0.9993981,0.00045130614,0.00015064162
+aku kecewa dengan iphone . aku pakai ip4s ini lama gila .,negative,negative,0.9995547,0.00022481979,0.00022038037
+cukuplah sekali aku pernah kecewa dengan lenovo .,negative,negative,0.99942964,0.00025401035,0.00031637526
+kemarin banget dengar cerita ini . wajar dong kalau saya kecewa dengan samsung . saya merasa tertipu . saya tidak dapat apa yang dijanjikan di awal .,negative,negative,0.9995048,0.00024509072,0.00025011183
+aku sudah 2x pakai samsung 2x kecewa . aku menyesal . aku tidak ingin pakai handphone merek itu lagi !,negative,negative,0.99947757,0.00026194763,0.00026040088
+samsung galaxy s6 . standar fon samsung ini . bila sampai satu peringkat . dia akan lagi dijuragan sendiri nya . saya pengguna samsung yang kecewa .,negative,negative,0.9994997,0.00025292754,0.00024733722
+kecewa dengan specs desain galaxy s5 . tidak sesuai dengan harapan . terlalu biasa saja .,negative,negative,0.9995511,0.00022841753,0.00022042246
+"kecewa banget sama id pusat servis pi . kan kita spent waktu untuk ke sini , tidak dikasih solusi . masa harus bolak balik .",negative,negative,0.9994742,0.00025565387,0.00027015878
+"baru sadar , bahwa selama ini ternyata saya bukan apple penggemar . saya adalah umat stevejob yang kecewa karena apple kalah inovasi oleh samsung .",negative,negative,0.99945074,0.0003041704,0.00024512067
+"kecewa aku dengan desain s4 , samsung ketandusan ide ! kenapa bisa perusahaan besar itu keilangan akal . mungkin isi orang-orang nya hanya orang biasa saja .",negative,negative,0.9994809,0.00024850955,0.000270585
+samsung galaxy s saya sudah diluncurkan semalam . saya kecewa desain nya standar banget . ekspektasi saya cuma terwujud 70 % . percuma terbawa sampai mimpi .,negative,negative,0.9995565,0.00022685181,0.00021657419
+hotel mau cek in aja ribet bersihkan kamar lama banget kecewa dah . ini pertama kalinya gue ke sana . terus langsung dikasih first impression yang tidak bagus .,negative,negative,0.9994936,0.0002452266,0.0002612234
+"sebagai indomie goreng mania , saya merasa kecewa kalau mendapati ternyata bumbu jebol di dalam kemasan , kudu bagaimana nek ngene ini ? gaduh . tidak profesional banget .",negative,negative,0.9994147,0.00021458595,0.00037076013
+"kecewa dengan kualitas barang dari depan kantor , chitato expired masih dijual untung aku masih baik . tadinya ingin lapor .",negative,negative,0.9994836,0.00028819416,0.00022812674
+"kecewa berat . baru tahu pop mie goreng sudah discontinue ya ? why ???!!!! padahal itu enak banget , terbaik .",negative,negative,0.9975159,0.00041302943,0.0020711038
+client kita komplain kami pun sangat kecewa . paling tidak bisa jujur jika tidak bisa tepat waktu untuk antar dari wtc ke indofood tower .,negative,negative,0.99944407,0.00025561766,0.0003003201
+selesai juga bikin surat pengunduran diri . dah ah tinggal tidur saja . besok pagi tinggal pergi ke gudang indofood sangat kecewa .,negative,negative,0.99952126,0.0002619471,0.00021690554
+indofood tukang bohong -- dapat pulsa dari mi 20.000 tetapi tidak di tanggepin kecewa tidak mau beli produk indofood lagi ah . kecewa . kecewa .,negative,negative,0.99940205,0.00030647303,0.0002915425
+"sumpah aku sedih banget dan kagol , popmie favorit aku sudah tidak ada lagi kecewa indofood aku itu padahal hampir setiap hari makan itu .",negative,negative,0.9994246,0.00024546258,0.00032998138
+"kecewa sama indofood , kata nya di sini tulisan nya sambal abc ekstra pedas tapi biro biro pedas , manis mah iya ini - . - tidak asik ah",negative,negative,0.99942255,0.0002409218,0.0003365747
+dengan ini saya nyatakan kecewa dengan indofood ! masa di indomie soto saya bubuk cabai nya kosong ! hak saya dihilangkan !,negative,negative,0.99949837,0.00025479452,0.0002468835
+"kecewa sama supir taxi masa menara indofood dibilang shangrila hotel , kalau memang tidak tahu ada baiknya tanya !",negative,negative,0.9995204,0.00023607224,0.0002435107
+"gimana ya antara kecewa atau sekadar deh sama r di indofood , karena pas rendang keluar itu heboh mampus enak nya enggak ketolongan . new varian noods din triliun capture dat magic .",negative,negative,0.9839002,0.0014986583,0.014601223
+"kecewa sama sales teh kahuripan . tawarkan produk maksa harus beli , sampai ngancem enggak bakal dikasih tiket / kupon mudik .",negative,negative,0.9994692,0.00029621372,0.00023460986
+saya sangat kecewa dengan klaim mobil saya . an . karpito . serena b 1764 toz . mohon penjelasan dari pihak bca karena hak dalam polis saya tidak dipenuh . jangan merugikan orang lain .,negative,negative,0.99950826,0.00022692286,0.0002647722
+"kecewa dengan xl , sudah 2 bulan berturut-berturut gagal debet ke kartu kredit bca status kartu normal padahal bulan-bulan sebelumnya lancar . malah suruh datang ke gerai xl , buat apa ada pusat panggilan !",negative,negative,0.99951005,0.0003229117,0.00016703272
+"sampai saat ini benar-benar enjoy deh pakai . tapi tadi kita coba cash kembali 50 % sunday ya nonton bioskop , di xxi epicentrum cuma bisa pkk debit bca saja . tidak bisa pakai kartu lain . penonton kecewa deh . __sad__",negative,negative,0.99938273,0.00028100857,0.00033618245
+"sungguh kecewa dengan pelayanan bca , khusus nya baca finance wtc mg 2 . pelayanan ovet kredit yang sungguh mengecewakan . sudah hampir 1 bulan lebih belum ada kabar juga , bahkan saya sudah membayar 2x tagihan cicilan masih belum ada kabar juga . tanya ke marketing juga respon nya tidak ada .",negative,negative,0.99941015,0.00028294063,0.00030686182
+sedang proses penukaran produk karena awam pertama kali urusan dengan blibli . maka pt bca tbk menyampaikan catatan ini serius . sangat kecewa keberatan karena tidak ada itikad baik .,negative,negative,0.99951494,0.00027253758,0.00021251259
+seperti yang sudah saya mention sebelumnya pak romi . data saya diketahui semuanya . oh iya . jikalau tutup akun bagaimana ya ? dan meminta semua data saya yang di bca tidak tersimpan lagi . saya kecewa . ingin tutup akun bca saja biar tidak terjadi seperti ini lagi .,negative,negative,0.9994647,0.00027355767,0.000261728
+"sebagai nasabah bank bca yang sudah lebih dari 10th , saya merasa kecewa . bca tidak dapat memberikan keamanan kepada nasabah nya . bagaimana bisa uang di rekening saya habis . terjadi transaksi berkali-kali di tanggal 19 20 mei kemarin yang bukan dilakukan oleh saya .",negative,negative,0.99950004,0.00027907212,0.00022089623
+"apl ini sangat membantu sekali dengan memberikan kemudahan dalam pesan tiket to bepergian ke mana pun , sehingga saya tidak harus keluar lagi to mmbli tiket , semoga aplikasi ini selalu lncar ya setiap x melakukan pemesanan .",positive,positive,0.000115136456,0.0009756015,0.99890924
+"dua kali sudah teman saya bookingkan tiket lewat aplikasi ini bagus-bagus saja . tidak sampai 2 mnit , kode booking nya langsung dikirimkan . mantap .",positive,positive,7.558486e-05,0.00017829864,0.99974614
+"alhamdulillahirrabil allamin , menggunakan aplikasi ini mudah . paling suka adalah penukaran poin sebagai pembayaran tiket bisa dilakukan dengan mudah , simpel dan terpercaya .",positive,positive,6.5731e-05,0.00020202348,0.9997322
+sempat agak takut pesan tiket pesawat di sini karena ulasan yang lain . tapi ingat teman pernah beli di sini lancar saja . akhirnya memesan pas banget di tfansfer cuma hitungan detik e tiket dikirim terima kasih lo . terima kasih promo nya lumayan . jadi lumayan untung .,positive,positive,9.8369215e-05,0.00013319944,0.99976844
+aplikasi yang sangat membantu dalam setiap perjalan saya . memuaskan pokok nya . segera coba .,positive,positive,8.546693e-05,0.00024447474,0.99967015
+"menyenangkan menggunakan aplikasi ini . selain sangat lengkap , aplikasi ini juga sangat rinci . yang paling menyenangkan adalah banyak promo nya .",positive,positive,8.784641e-05,0.00016638856,0.9997458
+dari dulu pas liburan saya selalu memesan hotel pakai tiket.com . untuk gaji yang saat-saat an seperti saya dan bisa dapat hotel bintang 5 cup ! wow banget enggak iniihh . apalagi ada tonight deals kita bisa dapatkan diskon sampai 50 % kalau pesan hotel di atas jam 6 malam . sudah pasti makin nikmat pas liburan ditambah lagi bisa istirahat di hotel bintang 5 yang nyaman dengan harga yang murah . terima kasih tiket.com .,positive,positive,0.000110862646,0.00014359615,0.99974555
+sumpah . suka banget . sudah limit nya lama . bonus tixpoint nya luar binasaah . tiket ke jakarta bisa dapat diskon 150 ribu .,positive,positive,0.00011441048,0.00018015043,0.9997054
+mantap . paling murah dan banyak bonus nya . apa ini bagus banget proses nya cepat saya kasi bintang 5 . aku makin suka kamu .,positive,positive,8.8304114e-05,0.00013242864,0.9997793
+"bisa memilih penerbangan . selain itu , cukup mudah dalam bertransaksi . lengkap aplikasi nya !",positive,positive,8.8175475e-05,0.00072042434,0.99919146
+banyak promo dan aplikasi mudah digunakan . proses sangat cepat . dan juga aplikasi nya bagus dan tidak rumit .,positive,positive,7.824615e-05,0.00016639775,0.9997553
+"saya suka beli tiket di tiket.com . oke banget , sangat membantu , respon nya cepat . yang pasti sangat memudahkan traveling saya .",positive,positive,7.32121e-05,0.0001727186,0.99975413
+"tiket.com sangat terpercaya . harga murah . lancar , praktis , efektif , dan efisien .",positive,positive,6.629209e-05,0.00020745113,0.99972624
+sangat puas dengan pelayanan nya tiket . com . selalu bokong tiket pesawat dari sini dan yang bikin nyaman nya kalau ada kslhan nm atau data lain bisa cepat diperbaiki dan tidak bikin ribet . terima kasih .,positive,positive,9.4139934e-05,0.00016432065,0.9997415
+saya selalu pesan tiket pesawat maupun kereta di sini . harga lebih murah . berbeda dengan aplikasi lain .,positive,positive,0.00011268158,0.0002900828,0.99959725
+"hotel ini adalah salah satu hotel yang wajib dikunjungi kalau buka puasa bareng , tempat nya menarik , mewah , staf nya ramah , makanan nya banyaakk jenis nya , menu nya komplet , dan suasana nya sangat menyenangkan tempat yang sangat indah .",positive,positive,9.340531e-05,0.00011620786,0.9997904
+"saya menginap dua malam bersama keluarga , secara keseluruhan hotel nya sangat bagus , bersih , fasilitas hotel lengkap , breakfast nya pun enak-enak , dan tentunya suasana hotel yang sejuk dan nyaman . cocok untuk pilihan menginap bersama keluarga .",positive,positive,0.00011043405,0.00012070523,0.9997688
+"proses cek in cepat , staf nya ramah dan helpfully . lingkungan hotel sangat asri , sejuk dan tenang . amenities di kamar lengkap . terdapat kampung ramadhan untuk berbuka dengan begitu banyak pilihan makanan yang siap memanjakan lidah . terbaik tempat untuk staf when kamu visi bandung .",positive,positive,8.977075e-05,0.00012260873,0.9997876
+"kami memakai berenam dan memakai 2 kamar . kamar besar dan bersih . breakfast nya enak , banyak varian nya , dan aneka segar juice . pelayanan sangat baik terutama pelayanan di restoran . sangat memuaskan . rekomendasi !",positive,positive,8.171458e-05,0.00013664064,0.99978167
+"melahirkan di rs hermina jatinegara sangat direkomendasikan . fasilitas lengkap , seperti fetotermal , perina , nicu , klinik tumbuh kembang , senam hamil , dan pmo . selain itu , hermina juga sangat pro asi dan imd . ditambah lagi semua kamar itu rooming in dengan bayi nya .",positive,positive,9.904894e-05,0.00016438945,0.9997366
+"kalau regis di rs hermina , banyak keuntungan yang didapat pasien . keuntungan nya antara lain kemudahan saat hari h melahirkan . selain itu , banyak juga gratisan nya , seperti gratis senam hamil , gratis kursus prenatal , gratis senam nifas , gratis kursus pijat bayi , dan masih banyak lagi . asik deh pokok nya .",positive,positive,9.555749e-05,0.00013173485,0.9997727
+"menurut ku , rumah sakit harapan kita itu rekomendasi . selain bisa rooming , suster nya juga membantu . soal biaya tidak usah khawatir karena pasti terjangkau .",positive,positive,8.3429506e-05,0.00015543085,0.99976116
+"asik banget pakai traveloka , diskon hotel sampai satu jutaan ! kita bisa langsung cek promo kemerdekaan . banyak harga spesial hotel untuk berbagai hotel di dalam negeri . seneng deh .",positive,positive,7.794318e-05,0.00014483964,0.99977726
+"kalau belanja di blibli.com tidak usah ragu . pertama , kita bisa leluasa memilih produk tanpa takut privasi kita terganggu . selain itu , kita juga dapat fasilitas pengiriman yang cepat dan gratis . bisa sambil sadar emat uang dan tenaga .",positive,positive,9.90138e-05,0.00037223866,0.99952877
+saya dukung ahok itu tidak ada hubungan nya dengan etnis dia atau agama ahok . bahkan saya tak tahu agama dia apa . saya dukung ahok karena saya suka fenomena baru dalam pemerintahan yang inovatif bersih dan banyak terobosan terobosan yang ia kerjakan dalam membangun pemerintahan .,positive,positive,9.552863e-05,0.00024017271,0.9996643
+"spasi bambang , jangan suka mengkafirkan sesama muslim . lu bukan malaikat tanpa dosa . beda pilihan , beda pemahaman , oke itu hak lu . tetapi tidak harus mejelek - mejelekin orang lain juga . tidak suka cara lo yang kayak gini .",negative,negative,0.99919266,0.00037420154,0.00043306215
+"suka banget sama siti nurhaliza . suara nya , wajah nya , attitude nya , sempurna ! kayak nya cuma dia penyanyi yang tidak ada haters nya . paling suka dulu pas dia rilis album transkripsi , lupa tahun berapa , lagu-lagu nya semua jadi favorit ku . semoga bisa duet sama di dalam album !",positive,positive,8.895927e-05,0.00015186057,0.99975926
+"kata dosen ku budaya korea itu kalau ada orang yang sudah baik sama mereka walaupun cuma sekali , mereka bakal balas kebaikan itu lebih banyak . maka dari itu mereka kalau memberi itu suka tidak muluk-muluk . seneng deh sama mereka .",positive,positive,0.00014808068,0.00015171005,0.9997002
+foto aku cuma modal kamera xiaomi : tetapi tetap suka !,positive,positive,7.733181e-05,0.0005880418,0.99933463
+"xiaomi ram - nya mantap , baterai awet juga . kamera depan nya juga lumayan . tidak menyesal beli ini .",positive,positive,7.724761e-05,0.00015753343,0.9997652
+"xiaomi . karena gue pakai xiaomi sekarang , sebelumnya oppo f1 . lebih suka xiaomi saja , baterai nya kuat . gue puas banget sih dengan xiaomi .",positive,positive,8.521929e-05,0.00019097383,0.99972385
+"temen gue telepon genggam nya xiaomi yang 2 juta saja masih kembali . pas gue tanya kenapa dia beli itu padahal bisa saja di beli iphone , dia jawab karena dia suka karena spek nya . melebih iphone yang lo pandang ricuh itu .",positive,positive,0.0017868995,0.0006491869,0.99756396
+"yang paling saya suka dari adalah . trully open source , sampai disediakan forum khusus . itu bikin nyaman banget , sih .",positive,positive,8.1408216e-05,0.00014990293,0.9997687
+agak nya xiaomi tidak main-main mau masuk pasar ponsel global . mantap ! saya selalu suka miui mereka : d,positive,positive,8.835385e-05,0.0001614784,0.9997502
+tidak dapat apple aku tidak kecewa kok . yang penting samsung galaxy grand sudah di tangan ku sekarang . aku senang .,positive,positive,8.9987945e-05,0.00018545453,0.99972457
+"terima kasih bapak presiden jokowi sudah hadir dan menginap di tengah-tengah kami warga lombok utara , kehadiran bapak menambah semangat kami untuk bangkit lagi",positive,positive,7.755767e-05,0.00043990024,0.9994825
+ketersediaan air adalah kunci ketahanan pangan kita . karena itulah pemerintah telah membangun 65 bendungan yang akan menjamin produksi pangan kita di masa depan . terima kasih pak !,positive,positive,9.528341e-05,0.0020008218,0.99790394
+terima kasih bang atas apresiasi nya . semoga pak cepat menemui wakil kami korban phk sepihak freeport . bila perlu pak presiden agar masalah kami terselesaikan .,positive,positive,0.00016039883,0.0010803128,0.99875927
+masyarakat papua dipastikan akan mendukung memilih jokowi saat pilpres 2019 karena masyarakat papua merasakan hasil pembangunan yang dicapai di era terima kasih pak,positive,positive,6.563128e-05,0.0014915054,0.99844295
+"beliau cinta rakyat , di cinta rakyat merakyat . terima kasih pak",positive,positive,6.296148e-05,0.00034181148,0.99959534
+semoga bapak selalu sehat . semoga bapak bisa melanjutkan dua periode . amin . saya mendukung bapak .,positive,positive,9.089856e-05,0.0003176204,0.9995915
+terima kasih kepada anies baswedan dan diego uno atas komitmen nya untuk tidak meninggalkan jabatan gubernur dan wakil gubernur selama 5 tahun . saya bangga memilih kalian .,positive,positive,6.561819e-05,0.00048069257,0.9994536
+karya-karya seperti itu layak menempati lokasi yang premium . indah dan klasik . saya suka . terima kasih pak anies,positive,positive,7.2558425e-05,0.00019069547,0.9997367
+bagus dong pak . terima kasih sudah bergabung . alhamdulillah . sukses selalu,positive,positive,7.702465e-05,0.00028449798,0.99963856
+terima kasih pak anies . sukses untuk anda . baru kali ini lihat trotoar jakarta yang lebar nya melebihi lapangan badminton . keren pak .,positive,positive,7.7343764e-05,0.00017979981,0.9997428
+doa kami untuk mu bapak anies . semoga allah ridho engkau sukses bersama pak prabowo ri1 ri,positive,positive,8.54196e-05,0.0061130123,0.99380153
+terima kasih untuk buah karya mu di jakarta yang jadi sejuk santun bersama pak sandi juga pak anies,positive,positive,6.629031e-05,0.00027811778,0.9996556
+gue paling suka pakai susu ultra yang lowfat . sumpah sih enak banget banget . malah gue cuma bisa menghabiskan indomie rebus kalau kuah nya diganti susu,positive,positive,9.313846e-05,0.0001566185,0.9997503
+"kenapa aku kok suka banget sama yang nama nya mi . apalagi mi indomie goreng dikasih kuah telur , berh ! rasanya mantap tjoy . pangsit di depan rumah gue aja kalah enak sama mi buatan aku sendiri .",positive,positive,0.0013708033,0.0003226881,0.9983065
+"sebenarnya lebih suka kari ayam sih kak , hehehe . tapi kalau label nya sudah indomie , apa saja masuk kok ke perut ku . karena aku penggemar berat indomie .",positive,positive,0.00018627898,0.00046923474,0.9993444
+"iya enak banget soal nya ; iya dong indomie mah teh terbaik . iya , lalu aku juga tidak suka orang yang padahal jelas-jelas dia salah dan harus nya minta maaf , tapi adem ayem saja sedangkan aku nya sudah menderita .",positive,negative,0.9991228,0.000293062,0.00058410043
+"yang terhormat , saya suka banget sama indomie . mau minta boleh tidak . inovasiin bungkus minyak nya biar gampang dibuka pakai tangan dong supaya tidak bleweran ketika tidak ada gunting . terima kasih .",positive,positive,0.00011753794,0.00018895787,0.9996935
+yang saya suka dari chitato indomie . konsistensi mereka meng - eksplore rasa lokal . kesan nya indonesia banget .,positive,positive,8.20867e-05,0.0001627333,0.9997552
+asus bagus . speaker - nya kencang kalau buat presentasi mayan . maka dari itu aku lebih milih asus dibanding yang lain .,positive,positive,0.0003435711,0.00041793863,0.9992385
+"xiaomi redmi note 5 atau asus zenfone max pro m1 saja 2,5 jutaan . sudah pakai snapdragon636 , batre gede , update os terjamin , kamera bagus .",positive,positive,6.5495566e-05,0.00049936544,0.9994351
+"kalau mau minum kopi , datangkan journey kopi records . ini kedai kopi anak musik banget . jualan kaset tape , cd , sampai vinyl ! yang punya juga paham sekali musik . kopi nya enak pol . teh terbaik !",positive,positive,7.7060846e-05,0.0001626908,0.9997602
+"aku lagi makan mangga potong ! aku suka banget buah mangga , besok kalau kepasar mau beli banyak-banyak lagi ah .",positive,positive,7.355002e-05,0.00017540588,0.99975103
+"jaemin itu soft banget hati nya . mudah tersentuh begitu , sayang banget sama nctzen juga . inti nya dia itu suka sama yang nama nya kasih sayang . itu kenapa aku suka banget sama dia .",positive,positive,0.00010920345,0.00017950614,0.99971133
+"ingin rekomendasi saja buat yang tertarik kuliner bandung , bacang yang ada di jalan naripan sebelah hotel ibis styles ibis yang warna hijau . sungguh , seenak itu ! buka dari jam 5 sore sampai jam 3 dinihari kalau belum sekali . harga 8 ribu . cocok buat ajak orang tersayang nya .",positive,positive,0.000100647005,0.00012007424,0.9997794
+"kuliner pertama yang harus dicoba itu ketan jompo . rasa jangan ditanya lagi , gurih , manis dan hangat nya ketan yang ditaburi bubuk koyah bisa banget menemani malam kalian di kota jember . harga nya juga murah , cuma tiga ribu . suka banget .",positive,positive,8.589011e-05,0.00013036889,0.9997837
+di jember itu ada tempat makan enak . nama nya warung bakaran mbak vivi . makanan nya enak-enak . bakaran nya itu pas banget matang nya . dan yang paling penting nya harga nya murah sekali untuk makanan seenak itu .,positive,positive,9.9049146e-05,0.000115456576,0.9997855
+"gue baru pertama kali ke tempat makan nama nya ayam rempah jember . rasanya bisa diadu sama makanan-makanan enak kelas atas . paduan nasi hangat sama ayam rempah terus disanding sama dua macam sambal dan minum nya jeruk panas , parah sih itu rasanya . ketagihan . bikin ingin lagi dan lagi dan lagi .",positive,positive,0.00011447152,0.000111286376,0.9997743
+di jember ada juga makanan nama nya tahu telur bangka . waktu itu belum pernah nyobain makanan yang begituan . eh sekali nya mencoba gue langsung jatuh cinta . top !,positive,positive,9.02993e-05,0.00013096437,0.9997787
+pujasera okm semanggi itu salah satu tempat makan yang lagi populer di jember . asik banget buat nongkrong . wifi - nya juga kencang . kayak nya sih bakal sering-sering ke sana .,positive,positive,9.086901e-05,0.0001267746,0.9997824
+haha . yang baru-baru sih sudah tidak begitu terlihat absurd nya . yang rog baru malah logo mata doang keren jadi nya . lenovo legion yang baru malah lebih-lebih lagi elegan nya . kalau saya pribadi sih suka .,positive,positive,0.00019900005,0.00016436924,0.99963665
+"buat gue kece banget lenovo itu . saking kece nya , layar laptop lenovo yoga 920 bisa ditekuk 360 derajat ! keren banget . memang benar sih , kadang different adalah lebih baik .",positive,positive,9.994411e-05,0.00016330567,0.9997367
+"ultra milk ini luv banget ya . sekali nya ngeluarin flavor baru , dua-dua nya favorit ku . tapi ku lebih sayang sama yang karamel sih .",positive,positive,0.00013242311,0.00016817152,0.9996995
+big cola itu enak banget . aku suka . dia tidak jauh beda enak nya dengan minuman cola lain . ditambah dia itu harga nya lebih murah . luv banget buat orang yang suka cola kayak aku .,positive,positive,0.00011067379,0.000120563025,0.9997687
+"dulu saya haus , setelah ke indomaret dan membeli big cola haus saya hilang , gila rasanya enak banget . sejak saat itu jadi keterusan suka minumkan big cola .",positive,positive,0.0005764659,0.00029638552,0.9991272
+"bca keren banget sih pelayanan nya . selain itu , dia mikirin karyawan nya banget . setiap hari saja karyawan nya dapat cemilan popcorn . salut sama pemimpinan nya . bukan cuma mikirin kenyamanan pelanggan , tapi juga karyawan .",positive,positive,9.8724144e-05,0.0001780407,0.99972326
+sumpah big cola jauh banget lebih enak daripada coca cola ! tidak terlalu manis dan tidak menyisakan pait di mulut seperti coke zero . wkwk norak ya gue baru mencoba . tapi asli enak banget .,positive,positive,0.17913271,0.0015701081,0.81929713
+aku sayang banget sama susu ultramilk . rasanya tiap ke indomaret tidak pernah tidak beli susu itu . enak . ketagihan .,positive,positive,9.7034586e-05,0.00012975949,0.9997732
+oppo f7 menurut gue mantap banget sih . mulai dari kamera depan nya yang bersih . terus layar nya penuh display pakai gorilla glass 5 . lalu kamera belakang nya naik tingkat banget dari yang sebelumnya . tidak menyesal gue beli ini hp .,positive,positive,7.974249e-05,0.00016000624,0.9997602
+sarapan nya enak dan pilihan nya lumayan banyak . kamar baik . ac - nya juga dingin . hotel aston gue rekomendasikan sih buat kalian-kalian yang mau menginap di hotel .,positive,positive,9.799874e-05,0.00011517665,0.9997869
+"ini , ya , menurut gue tentang hotel aston itu , pertama staf hotel tanggap , cepat dan ramah . kedua , untuk sarapan lumayan enak dan untuk anak-anak suka sekali dengan kolam renang anak termasuk saya dan istri . ketiga yang pasti bersih .",positive,positive,8.655695e-05,0.00013874647,0.99977475
+kolam renang di hotel aston bikin tidak mau berenti berenang . nyaman banget . air nya bersih . tempat bilas nya nyaman .,positive,positive,8.836113e-05,0.00013534506,0.9997763
+wah keren ya persiapan bni . saya juga mendukung . semoga bisa berjalan lancar .,positive,positive,8.092735e-05,0.0002498166,0.9996693
+lebih enak lagi kalau nasi padang oreo momogi chocolatos . terus semua itu di campur di aduk pakai tangan ? baru dimakan . enak banget .,positive,positive,9.668719e-05,0.00012801278,0.99977535
+sudah lama tidak minum ultra milk rasa stroberi . pas sekarang minum merasa enak sekali tidak tahu kenapa . ketagihan . rasanya ingin beli sekardus gede buat diminum sendiri .,positive,positive,0.00031427844,0.00026728533,0.9994185
+"go jek makin sini makin keren deh . semoga makin baik ya dalam pelayanan dan aplikasi nya ya go car , go jek , dan go go lainnya . chiiiiirrs .",positive,positive,0.000111526715,0.00013315529,0.9997553
+"go jek . kalian harus tetap ada , karena kami bukan sekadar butuh angkutan . kami juga butuh pelayanan yang prima seperti biasanya . saya sangat mendukung kalian .",positive,positive,0.00010231269,0.00027586333,0.99962175
+saya senang di bali bagus pelayanan go-jek - nya . sangat terbantu dengan keberadaan nya . memang harus ada terus supaya pelayanan nya semakin memuaskan .,positive,positive,8.936359e-05,0.00019240232,0.99971825
+kalau driver go jek tidak pelayanan prima meminta bungkus acar untuk mengambil saos tambahan hilang nafsu makan saya . bravo driver go jek .,positive,negative,0.98551756,0.012325409,0.0021570756
+banyak alasan saya bisa merasa puas dengan pelayanan go jek . go jek tidak pernah lepas dari tanggung jawab . itu adalah nilai plus yang belum tentu dimiliki oleh perusahaan yang lain .,positive,positive,0.00013061729,0.00022002932,0.9996494
+go jek selalu jadi inspirasi untuk perusahaan-perusahaan di indonesia . pelayanan nya bravo . selalu berkembang setiap waktu dan memberi kemudahan bagi pelanggan .,positive,positive,7.63426e-05,0.0003540859,0.9995695
+suka sama hotel ibis . dia selalu bikin inovasi buat menjaga kenyamanan pelanggan . selalu konsisten juga memberi pelayanan yang terbaik untuk tamu .,positive,positive,6.831061e-05,0.00025162005,0.99968016
+"kepada yang terhormat ibu dari ayi djembarsari . selamat menunaikan tugas , bu , sebagai dirut rshs . semoga pelayanan rshs semakin baik . saya bangga kepada ibu .",positive,positive,7.1571136e-05,0.0005021449,0.99942625
+terima kasih atas saran yang kamu berikan kak . kami akan selalu berusaha untuk meningkatkan pelayanan kami untuk pengalaman belanja yang lebih menyenangkan ya .,positive,positive,0.00016683858,0.0016219688,0.99821126
+"hai kak , terima kasih atas masukan kamu ya . saran kamu sangat berharga bagi kami . kami akan berupaya meningkatkan performa aplikasi dan pelayanan kami untuk pengalaman jual - beli yang selalu menyenangkan untuk kamu dan semua sobat shopee ya kak :",positive,positive,8.917228e-05,0.0006455067,0.99926525
+"keleveru terbaik memang , dari kualitas , kuantitas , pelayanan pun terbaik . tidak salah pilih aku .",positive,positive,7.465805e-05,0.00022304276,0.9997023
+cocok banget gue pakai shope . sudah mana ongkos kirim gratis . pengiriman juga aman dan lancar .,positive,positive,8.012347e-05,0.00016950237,0.99975044
+"alhamdulillah selama beli di lazada tidak pernah bermasalah . barang-barang nya lebih lucu-lucu . pelayanan juga lebih baik dari yang lain . sudah deh kalau beli apa-apa , aku mau beli di lazada saja .",positive,positive,9.0632006e-05,0.00019613309,0.99971324
+"karena shopee bukan barang shope , dia itu tempat belanjaan aku yang paling luar biasa ! pelayanan nya oke punya , disko nya banjir !",positive,positive,0.49815926,0.002390849,0.4994499
+"harus belanja di shopee karena shopee itu memberikan bukti pelayanan yang baik , bukan sekadar janji doang , seperti mantan itu",positive,positive,0.002247245,0.019154238,0.9785985
+harus belanja di shopee karena pelayanan dari shope itu benar benar memuaskan pelanggan dan takkan mengecewakan .,positive,positive,7.5765856e-05,0.00023437201,0.9996898
+karena hanya shope yang pelayanan nya memuaskan . diskon besar-besaran . barang nya juga pasti nya bermerek . mantap .,positive,positive,7.67562e-05,0.00015303594,0.9997702
+shopee tidak pernah mengecewakan pelanggan selalu memberikan yang terbaik dalam pelayanan . pokok nya shopee selalu memberikan pelayanan dengan baik .,positive,positive,9.887191e-05,0.00020710325,0.999694
+"shopee itu pusat pembelanjaan online terpercaya dengan pelayanan yang memuaskan . yang paling menarik adalah pemberian diskon yang besar-besaran . aku suka , aku suka .",positive,positive,7.273517e-05,0.00018843503,0.9997389
+kalau ada permasalahan di toko pedia bisa langsung terselesaikan dengan mudah dan cepat . pelayanan nya juga jelas . pusat panggilan yang harus dihubungi juga selalu aktif . memuaskan !,positive,positive,7.500118e-05,0.00026340035,0.9996617
+marketplace pilihan gue ya tokopedia - lah . toko pedia itu selalu berusaha memberi pelayanan terbaik buat semua pengguna nya . kalau ada keluhan juga pasti langsung ditanggapi . salut .,positive,positive,7.179751e-05,0.000239568,0.99968874
+"senang sekali gue dengan pelayanan komplain di , di saat penjual tidak menggubris , tokopedia memberikan solusi dengan cepat , pasti nya dengan investigasi yang tidak berlarut-larut . ya walau harus berakhir dengan pengembalian dana dana . jadi gue tidak pernah bosan buat belanja di tokopedia .",positive,positive,0.00010600169,0.00016079383,0.99973327
+terima kasih atas tanggapan dari 2 keluhan yang saya alami mengenai hilang nya kuota data saya . terima kasih xl karena sudah betul-betul menanggapi dan memberikan solusi yang sangat memuaskan atas keluhan-keluhan saya . saya jadi merasa sangat terbantu,positive,positive,9.7677206e-05,0.0003938066,0.9995085
+"kemarin itu pertama kalinya mencoba fatmilo yang white milo . demi apa pun itu enak banget sih ampun aku itu tidak bisa berkata-berkata lagi ! enak banget , selera gue bangetlah !",positive,positive,0.00016135375,0.00015304184,0.99968565
+"satu hal yang gue suka banget dari masjid agung sunda kelapa adalah surga jajanan kaki lima di luar masjid . nasi gila , sate ayam , soto mi , tempe mendoan , es buah , thai tea , sampai es kepal milo ada di sini .",positive,positive,9.701158e-05,0.00013609293,0.9997669
+"ada yang suka makanin milo bubuk langsung dari saset nya tidak ? iya , sama . memang enak banget gimana gitu sih rasanya . gue bisa setelah lima bungkus sendiri .",positive,positive,0.00011691102,0.00018184852,0.9997012
+terima kasih kembali . oh iya garuda dan traveloka cepat respons . mantap dan keren .,positive,positive,7.7723984e-05,0.00016606959,0.9997563
+"mantap banget ikut kontribusi di google local guides . kemarin dapat voucher diskon traveloka , terus ini dapat tokocash tokopedia lagi . aku senang .",positive,positive,6.757812e-05,0.00020713742,0.9997253
+"wuih , ada yang baru di aplikasi nih . sekarang bisa pesan tiket bus ? mantap !",positive,positive,8.0990576e-05,0.00019435301,0.99972457
+"barusan memesan pesawat via traveloka , seperti biasanya . kadang pakai , kadang booking.com , kadang agoda . mana yang paling asyik aja . hidup jadi lebih mudah . mantap traveloka .",positive,positive,8.5910564e-05,0.00017167722,0.9997423
+"terima kasih , pelayanan mantap nih . pengembalian dana cair kurang dari 12 jam ! rekomendasi banget traveloka !",positive,positive,8.5685344e-05,0.0001457333,0.99976856
+mantap . terima kasih atas proses pengembalian dana yang cepat . waktu maksimal 90 hari tapi baru satu hari sudah ditransfer . 2 thumbsup,positive,positive,0.00010446508,0.00036767992,0.9995278
+"saya tambah setia ini sama traveloka , sekarang pilihan maskapai nya makin banyak . payment nya mudah . selaint itu , harga nya murah dari yang lain . mantap",positive,positive,8.9040375e-05,0.00012638966,0.99978465
+"makin mantap sekarang , sudah ada menu pesan hotel lengkap dengan rating - nya . semoga makin sering ada promo ya . pasti saya pantengin terus",positive,positive,0.0001287086,0.0001854012,0.9996859
+e - tiket sudah saya terima . mantap ! reservasi cepat harga murah ! nomor 1 tiketing online indonesia .,positive,positive,7.0602524e-05,0.00019237712,0.9997371
+"hari ini iseng mencoba versi beta nya , mantap search engine nya . tidak pusing lagi kalau mau cari tiket murah dan waktu penerbangan : memudahkan aku .",positive,positive,7.688677e-05,0.00021192807,0.9997112
+"keren air asia . setelah malaysia , indonesia , thailand , filipina , jepang dan india , bakal ada air asia vietnam dan air asia china .",positive,positive,0.00011656413,0.00089487457,0.99898857
+air asia ini keren banget . kasih tiket gratis seumur hidup buat atlit asia pemenang medali di olimpiade rio .,positive,positive,6.539909e-05,0.00022072763,0.99971384
+top deh hari ini lion air cengkareng balikpapan on time sekali . mantap harus nya sepeti ini terus . sangat memuaskan .,positive,positive,8.2274004e-05,0.00014167262,0.99977607
+"bu memang mantap . semoga siapapun presiden nya , menteri kelautan perikanan tetap bu susi . amin .",positive,positive,7.906626e-05,0.00045432482,0.9994666
+"mantap bu saya juga akan ikut ke pantai bu . biar laut kita bersih , kalau kotor nanti malah ditenggelamkan dengan bu susi . hehehe .",positive,positive,0.00015240029,0.00023618696,0.99961144
+"antusias para pemilik agen sangat luar biasa dan terima kasih untuk para petinggi jne yang berkenan hadir dalam acara kami , dan terima kasih untuk para agen / mitra jne yang juga turut hadir dalam acara ini . semoga di tahun depan akan semakin mantap",positive,positive,8.223773e-05,0.000375624,0.99954224
+kebiasaan paling keren dari tiki / jne adalah langsung memberi laporan kalau yang menerima paket tidak ada di tempat tanpa telepon dulu ke si penerima . mantap !,positive,positive,7.504319e-05,0.00022684888,0.99969804
+"selamat ulang tahun bdo . petugas nya pada ramah-ramah . umur 26 sudah matang dan mantap . sukses selalu , karyawan nya pada sehat .",positive,positive,8.131202e-05,0.00022710263,0.9996916
+mantap sekali di hari libur tetap mengantarkan paket ke tujuan ! benar-benar terapkan semangat kemerdekaan id bdo !,positive,positive,7.030749e-05,0.00029082038,0.9996389
+pengiriman barang menggunakan jne sangat memuaskan . tanggal sampai pengiriman barang sesuai . pelayanan sangat ramah . harga juga sangat masuk akal dan terjangkau .,positive,positive,7.903532e-05,0.00015442641,0.9997665
+"saya suwandi sudah pesan tiket pak - cengkareng tuk penerbangan tanggal 20 jam 06.46 via pesawat nam air . namun sampai dengan hari ini tanggal 17 juli , saya belum terima info apa pun , transfer dari bri syariah ke bank mandiri . mohon bantuan nya untuk diinformasi kembali . terima kasih .",neutral,neutral,0.00057185366,0.99857974,0.0008484163
+daftar harga dispenser 2018 terbaik yang ada di blibli.com memuat banyak produk . salah satu nya adalah miyako wdp - 200 dispenser . produk ini merupakan dispenser dengan penempatan galon di bawah sehingga anda tidak perlu mengangkat galon saat akan mengisi air .,neutral,positive,0.00034842876,0.17971314,0.8199384
+"samsung , panasonic , sharp dan berbagai produsen lainnya telah memasarkan berbagai macam jenis mesin cuci dengan fungsi yang beragam .",neutral,neutral,0.00012507188,0.9994727,0.00040223045
+kami segenap direksi dan karyawan pt smartplus consulting indonesia mengucapkan selamat hari raya idul fitri 1439 h .,neutral,neutral,0.00013648864,0.9995365,0.00032705098
+sudahlah . ini negara demokrasi . jangan saling membual . masing-masing punya pilihan . pilih prabowo minggu . tidak mau pilih jokowi juga tidak apa-apa . bebas .,negative,negative,0.9960135,0.0021876267,0.0017988038
+"kami bukan dalam kapasitas menentukan jangan / nyapres , mbk .",neutral,negative,0.9975314,0.0020599735,0.00040864781
+"adab di media sosial itu jelas , kok . suka silakan like , mengikuti . tidak suka , unfoll / block , simpel . dan kita memiliki hak yang sama untuk melakukan nya .",neutral,negative,0.997203,0.0016835424,0.0011134966
+"kalau tidak suka gaperlu didukung mas , dukung saja yang menurut mas daus itu bisa bawa indonesia jauh lebih baik . yang penting kita harus menomorsatukan asas etika .",neutral,positive,0.0039283973,0.0018604404,0.99421114
+"kamu bisa punya koleksi bts dengan membeli smartphone lagi k9 . selain tersedia wallpaper dan tema di dalam nya , kamu juga dapat poster dan postcard bts .",neutral,neutral,0.00014753338,0.99700695,0.0028455628
+siarin bola asian games lewat parabola dong . puluhan juta pasang mata di luar jawa yang pakai parabola pasti kecewa kalau tidak bisa menonton .,negative,negative,0.99956554,0.00023916665,0.00019531348
+ada tiga tahap . pertama harus unlock bootloader terus pasang twrp terus robot deh xiaomi kamu tipe berapa ya ? soal nya suka beda gitu loh,neutral,positive,0.03145279,0.0040259296,0.96452135
+"maaf ini oot . yang hape nya xiaomi , bisa bantu aku tidak . ini kalau aku lagi buka twit atau saya begitu suka menang . nah yang aku lingkarkan merah itu aplikasi yang menghilang begitu . ada yang tahu kenapa dan bagaimana cara menyembuhkan nya :",neutral,negative,0.9965327,0.0024784966,0.0009888369
+di indonesia pilihan brand smartphone kan melimpah . kalau tidak suka cara xiaomi menjalankan bisnis nya ya tinggal pilih brand lain . dibawa santai saja .,neutral,positive,0.0041023013,0.002248772,0.9936488
+pendaftar towel-towel lagi g7 thinq membludak hingga 3x kapasitas tempat . ke depan nya bakal segera ada towel-towel huawei nova 3i dan mungkin samsung galaxy note 9 .,neutral,neutral,0.0001378334,0.9989538,0.0009083265
+di depan sana masih ada kompetisi foto dengan tema morning feel .,neutral,neutral,0.00012305954,0.9993266,0.00055042346
+oke . saya akan segera menuju ke cabang bca terdekat .,neutral,neutral,0.00019958519,0.99951243,0.00028796238
+"isi pulsa via atm bca tadi jam 17.48 sampai sekarang belum masuk , boleh tolong dicek ? terima kasih",neutral,neutral,0.00036918672,0.99948907,0.00014167503
+mau tanya apa nomer ini 622129265555 benar nomer kantor bca jakarta yang menangani kartu kredit ? saya tunggu jawaban nya ya,neutral,neutral,0.00021779058,0.9995478,0.00023436129
+"hai mas cepy . saya sudah ke bank bca terdekat untuk langsung diproses pergantian kartu , ya",neutral,neutral,0.00019439288,0.99955016,0.00025541452
+"hai , ken . saat ini isi e-money flazz dari bca belum bisa di jenius , ya . kamu bisa menyampaikan saran kamu melalui bagian dari kami di jenius co . create , info lengkap bisa ku njungi : . terima kasih .",neutral,neutral,0.00025028523,0.99856323,0.0011865369
+selamat siang . kamu bisa menggunakan tarif ramai-ramai untuk rombongan serta memanfat promo cashback dari rekanan bank seperti bank bri dan bca .,neutral,positive,0.0004036926,0.49098957,0.5086068
+"di pesona festival pasar terapung , ada juga permainan tradisional balogo , festival kain tradisional sasirangan , kompetisi chef hotel dan restoran terbaik , festival kuliner desa banjar , lomba hias perahu jukung , lomba fotografi , dan masih banyak lagi yang lainnya .",neutral,positive,8.5990265e-05,0.0013518683,0.99856216
+"asisten pelatih pskc cimahi , nurjati merasa tim nya sangat bangga bertemu dengan tim sebesar persib bandung di babak 128 besar piala indonesia 2018 .",positive,positive,0.00010132268,0.005108833,0.99478996
+"selamat siang . jika selama 6 bulan tidak terdapat saldo rp . 0 tidak ada transaksi , maka sudah otomatis closed . namun untuk pengecekan status rekening anda dapat menghubungi bni call 1500046 .",neutral,neutral,0.00026433353,0.99957234,0.0001633006
+"selamat pagi , untuk melihat tagihan dapat menghubungi bni call 1500046 , kemudian tekan 0 untuk berbicara dengan bni call officer lalu tekan 2 untuk berbicara dengan bni call officer layanan kartu kredit . nanti petugas kami akan membantu anda .",neutral,neutral,0.00029831487,0.9994604,0.00024129101
+"selamat pagi . silakan hubungi bni call 1500046 untuk melakukan pemblokiran . setelah itu , silakan datang ke kantor cabang bni terdekat dengan membawa ktp , surat keterangan hilang dari kepolisian , dan buku tabungan untuk penggantian kartu nya ya .",neutral,neutral,0.0004126903,0.9994405,0.00014683216
+"tadi sore saya baru cek email dan sudah transfer kekurangan 30.000 , tapi belum ada balasan lagi . apakah transferan nya sudah masuk ? atas nama ellena saufika , no. cust 253360 , tf via mbanking bni .",neutral,neutral,0.00035179558,0.9994479,0.00020037196
+"jakarta , 29 november 2017 di hotel ibis kramat 100 jakarta pusat , balai ksda jakarta mengadakan bimtek web - based integrated system peredaran tsl secara online e - permit untuk mengenalkan sebuah aplikasi pelayanan pemanfaatan tsl yang dinamai si pinter sistem perijinan terpadu .",neutral,neutral,0.00018313865,0.9994733,0.000343555
+"dalam kunjungan kerja nya ke provinsi jawa barat , presiden meninjau pelayanan bpjs dan kartu indonesia sehat kis di rumah sakit umum pendidikan rsup dari . hasan sadikin rshs , kota bandung , kamis siang , 22 februari 2018 .",neutral,neutral,0.0002252708,0.9995875,0.0001872529
+hari ini rshs berusia 89 tahun .,neutral,neutral,0.00019917302,0.9995976,0.00020329282
+"pada tanggal 16 februari 2018 esok poliklinik rawat jalan rshs tidak melakukan pelayanan dikarenakan hari libur nasional . poli kembali buka hari senin , 19 februari 2018 .",neutral,neutral,0.00042270293,0.9994111,0.00016624769
+kami ingin mengumumkan bahwa mal bom kini hadir di shopee mal !,neutral,neutral,0.0004444586,0.99940884,0.00014668309
+"hari ini periode submission xpresound telah ditutup , ya . dan para juri akan memilih 5 finalis yang akan diumumkan tanggal 18 agustus nanti .",neutral,neutral,0.00016360954,0.9995178,0.00031858016
+"informasi tambahan bahwa untuk pembayaran rp 2 juta yang bapak lakukan tidak menjadikan limit menjadi rp 7 juta , melainkan pembayaran tersebut akan mengurangi tagihan yang sedang berjalan . jika kartu kredit dalam keadaan berlebihan limit maka akan dikenakan biaya rp 40 ribu .",neutral,neutral,0.0005438629,0.99656206,0.0028940893
+sebentar lagi asian games 2018 dimulai nih ! coba tebak ada berapa cabang olahraga yang dipertandingkan di asian games nanti ! lalu menangkan hadiah kompor spesial dari rinnai untuk 1 orang lazadians yang beruntung !,neutral,neutral,0.00024212846,0.9306192,0.069138706
+"saat kunjungan ke hotel , menag banyak menerima apresiasi atas layanan haji tahun ini .",positive,neutral,0.00030934167,0.6121494,0.3875412
+pagi ini pemkab pemalang melalui menyelenggarakan kegiatan launching sistem layanan informasi publik secara online dan rakor ppid di salah satu hotel di pemalang 10 / 7 / 2018 .,neutral,neutral,0.00017871059,0.99960214,0.00021916197
+"kemnaker ri menyelenggarakan pameran kesempatan kerja job fair nasional tahun 2018 di balairung hotel bumiwiyata depok , jawa barat tanggal 4 - 5 juli 2018 . job fair ini tidak dipungut biaya / gratis .",neutral,neutral,0.0003284127,0.91624784,0.08342371
+"gelaran jateng wow 2018 telah usai pada 31 maret lalu . dari pelaksanaan selama dua bulan penuh , kegiatan ini telah meningkatkan hunian hotel mendatangkan ribuan kunjungan wisatawan mancanegara ke jawa tengah .",positive,positive,0.0002019413,0.100732274,0.89906585
+presiden harapkan menpar ri dan menko untuk mengajak pelaku pariwisata baik hotel maupun maskapai penerbangan untuk juga diajak memberikan informasi mempromosikan wisata di indonesia khusus nya bali .,neutral,neutral,0.0002157539,0.9995364,0.00024790008
+gubernur dki jakarta anies baswedan membentuk tim evaluasi tata kelola air minum . pembentukan tim ini tertuang dalam keputusan gubernur nomor 1149 tahun 2018 yang ditandatangani 10 agustus 2018 . tim ini diketuai sekretaris daerah saefullah dengan wakil ketua asisten pembangunan dan lingkungan hidup yusmada faizal .,neutral,neutral,0.00017296811,0.9995307,0.00029642464
+"tujuh pemain real madrid akan menyamai rekor paolo maldini dan dani alves yang sampai saat ini masih menyandang predikat raja di piala super eropa . ketujuh pemain yang dimaksud adalah dani carvajal , sergio ramos , marcelo , luka modric , karim benzema , isco , dan toni kroos . di antara tujuh pemain itu , sudah ada enam pemain yang meraih tiga gelar piala super eropa bersama real madrid , yakni carvajal , ramos , marcelo , modric , benzema , dan isco 2014 , 2016 , 2017 .",neutral,neutral,0.00041588387,0.9956714,0.003912787
+"keberadaan peraturan presiden nomor 54 tahun 2018 tentang strategi nasional pencegahan korupsi yang telah diteken oleh presiden joko widodo pada 20 juli 2018 silam diharapkan mampu menghasilkan perubahan mendasar , khusus nya terkait tiga aspek . ketiga aspek itu menyangkut perizinan dan tata niaga , keuangan negara , dan penegakan hukum serta reformasi birokrasi .",neutral,neutral,0.00023339206,0.99720603,0.0025605105
+"beberapa fungsi layanan kami membutuhkan pendaftaran akun dengan memilih identifikasi pengguna id pengguna dan kata sandi unik , serta memberikan informasi pribadi tertentu . apabila anda memilih id pengguna yang dianggap tidak sopan atau tidak pantas oleh shopee atas kebijakan nya sendiri , shopee berhak untuk menangguhkan atau mengakhiri akun anda .",neutral,neutral,0.37789598,0.62082803,0.0012759859
+"sebuah musibah baru saja menimpa kampung adat megalitikum gurusina di bajawa , flores . kebakaran hebat yang terjadi pada senin 13 / 8 sore hampir menghanguskan seluruh kampung . total 27 dari 33 rumah adat yang ada habis dilalap api bersama semua cerita dan sejarah nya .",neutral,neutral,0.08022947,0.89715487,0.022615705
+"di usia 57 tahun , saat nya gerakan pramuka di tanah air menjawab tantangan zaman baru . anggota pramuka harus dididik bukan hanya bahasa morse , tetapi juga pengetahuan digital seperti coding , artificial intelligence , advance robotic , dan internet of things .",neutral,neutral,0.0016891541,0.65822417,0.3400867
+"dalam paparan nya , menkeu smi menekankan penting nya menjaga integritas taxmin sebagai penyalur utama informasi perpajakan agar menyampaikan informasi yang baik dan benar kepada masyarakat melalui media sosial yang dimiliki nya .",neutral,neutral,0.00026306292,0.9994413,0.00029554882
+"sahabat mido , untuk kenyamanan pemohon paspor dan menghindari praktik percaloan , direktorat jenderal imigrasi bekerjasama dengan kementerian keuangan melalui bank-bank yang tergabung dalam sistim informasi penerimaan negara bukan pajak online simponi .",neutral,neutral,0.00015348436,0.9995347,0.00031186448
+"hai kak . saat ini jam opertional restoran pizza hut belum sampai 24 jam ya . sekadar informasi restoran ph dan phd berbeda menu dengan konsep nya , informasi mengenai phd kk dapat menghubungi 1500600 atau tanyakan ke akun official nya id kak .",neutral,neutral,0.00043635242,0.99929845,0.00026521902
+"juru bicara komisi pemberantasan korupsi kpk febri diansyah mengungkapkan , laporan harta kekayaan calon presiden joko widodo telah terverifikasi lengkap . kpk dalam waktu dekat akan mengumumkan laporan harta kekayaan jokowi di situs resmi kpk .",neutral,neutral,0.00018032105,0.9995764,0.00024324394
+dia tidak pantas jadi pemimpin negara ini .,negative,negative,0.9995553,0.0002313505,0.00021325977
+"tidak perlu diragukan lagi , semua orang memang membenci dia , aku pun sama .",negative,positive,0.001287278,0.0010936109,0.9976191
+"selalu tidak suka sama cara dia ngomong , belepotan , dan sok paling mengerti sama masalah di negara ini .",negative,negative,0.9995289,0.0002228393,0.00024834357
+pelayanan di supermarket itu payah .,negative,negative,0.9995578,0.0002391454,0.00020308263
+"aku kecewa dengan pelayanan hotel yang semalam aku tempati , kamar mandi kotor , pelayan tidak ramah .",negative,negative,0.999526,0.00021139592,0.0002625899
+"parah , sih , bikin emosi naik ngobrol sama pelayanan pelanggan bank itu , songong setelah .",negative,negative,0.99954754,0.00024102732,0.00021141238
+dia tidak cocok pakai baju mahal karena dari sana nya memang sudah kelihatan kayak orang miskin .,negative,negative,0.99953043,0.00022405662,0.00024559934
+"harga makanan di restoran tadi mahal banget , sudah begitu tidak enak lagi makanan nya .",negative,negative,0.9994868,0.00020012175,0.00031297188
+"nyesel deh beli baju di toko tadi , kualitas nya murahan banget .",negative,negative,0.9995535,0.0002113864,0.00023507625
+"ipuh , pantesan tidak pernah didatangkan banyak orang , ternyata tempat makan di sana dalem nya kotor banget , sampah saja dibiarkan berserakan .",negative,negative,0.9994874,0.00020802913,0.00030453425
+"tidak ada enak nya makan di sana , bakso tidak enak , teh manis nya rasanya aneh , mi ayam nya mie nya kelembekan , tidak mau lagi deh ke sana .",negative,negative,0.9993094,0.00024547643,0.00044503677
+"benci banget sama pelayanan di rumah sakit itu , tidak ada adab nya .",negative,negative,0.99954116,0.00021018912,0.00024864165
+saya tidak mau bicara lagi sama orang bodoh kayak dia .,negative,negative,0.9994678,0.0002890917,0.00024319894
+"sampai kapan pun , saya tidak sudi berbagi sama orang yang tidak tahu terima kasih biarpun dia keluarga saya sendiri .",negative,negative,0.9994937,0.00025455898,0.00025177567
+"gue tidak puas sama pelayanan kerja di tempat kemarin , hak-hak karyawan dibatesin banget .",negative,negative,0.999509,0.00023277984,0.00025824708
+"gue sudah mengecap dia jelek sih , jadi mau sebaik apa pun sikap nya , gue tetap tidak suka dia .",negative,negative,0.9995154,0.00023108372,0.0002535967
+"setelah diperhatikan , iklan di indonesia paling tidak kreatif dibanding negara lain , terutama thailand .",negative,negative,0.9995585,0.00022021399,0.00022123763
+"tidak mengerti lagi sama perfilman di indonesia , tidak berkualitas banget .",negative,negative,0.9994856,0.00021222747,0.00030220818
+"gue enggak suka sama pelatih timnas yang sekarang , strategi yang dibikin nya tidak bisa dipakai buat mengalahkan lawan .",negative,negative,0.9994925,0.00023434163,0.00027308986
+"orang-orang di indonesia itu memang begitu , kerjaan nya nethink terus sama pemimpin . tidak suka gue .",negative,negative,0.99943095,0.00026596288,0.00030305432
+"kadang bingung sih kenapa mulut netijen pada tidak bisa dijaga , bisa nya behina terus . aneh .",negative,negative,0.999461,0.00030859522,0.00023037473
+ah persija mah cupu .,negative,negative,0.999363,0.00034378387,0.0002931375
+persija cuma bisa mencari ribut saja kalau lagi main di lapangan . main nya tidak jago sama sekali .,negative,negative,0.9993319,0.00032779394,0.00034028885
+memang masih zaman ya ngomong pakai kode-kodean ? tidak suka banget gue sama orang yang kayak gitu .,negative,negative,0.99948394,0.00024680956,0.00026924087
+harus nya pop ditenggelamkan di indonesia karena cuma bikin anak muda lupa agama .,negative,negative,0.999246,0.00048604957,0.00026807567
+"kagak ada faedah nya kenal kpop , yang ada mata kita dibutakan terus bikin kita muja-muja manusia .",negative,negative,0.98969114,0.0013404528,0.008968416
+entah kenapa gue enggak suka banget sama politisi yang bisa ngemis-ngemis suara rakyat dengan manfaatkan harga diri ulama .,negative,negative,0.99945754,0.00028404256,0.00025837298
+"menyesal gue beli vivo , kamera nya tidak bagus .",negative,negative,0.99954754,0.00025110296,0.00020137204
+"sudah berkali-kali mencoba produk apple , tetap tidak suka .",negative,negative,0.99954164,0.00027074676,0.00018765619
+produk lokal memang cetek .,negative,negative,0.9994997,0.00025807723,0.00024220633
+band di indonesia tidak berkualitas dah .,negative,negative,0.9995129,0.00022390427,0.00026317989
+"kalau dibandingkan sama jepang , indonesia itu tidak ada apa-apa nya .",negative,negative,0.9988355,0.0007831729,0.0003813938
+netijen mulut nya sampah semua . tidak berfaedah .,negative,negative,0.9995196,0.0002509872,0.00022954542
+menurut gue sih indonesia bakal susah bangkit kalau isi otak penduduk nya gitu-gitu aja .,negative,negative,0.99907625,0.0005279828,0.00039581928
+"percuma 2019 ganti presiden , kayak makan buah simalakama . tidak ada untung nya .",negative,negative,0.9993389,0.00034481977,0.00031628017
+"kepemimpinan di indonesia mah cuma kayak panggung komedi , rakyat nya juga sama saja , cuma bisa nontonin saja . tidak ada yang baik",negative,negative,0.9992951,0.0004079741,0.00029683905
+sandi uno tidak bertanggung jawab banget deh sama jakarta .,negative,negative,0.99940753,0.00023563173,0.00035678307
+"sebenarnya yang dicari sama para pejabat di indonesia hanyalah kekuasaan , bukan mensejahterakan rakyat . payah .",negative,negative,0.99953663,0.0002686182,0.000194821
+"sumpah ya gue terganggu banget sama suara nya komentator bola di indonesia , malah bikin esmosi jiwa .",negative,negative,0.9995617,0.0002477263,0.00019058665
+pemain persib main nya jelek .,negative,negative,0.9995204,0.0002270055,0.00025264372
+artis cowok pop banci semua .,negative,negative,0.9993131,0.00034858566,0.00033829283
+harga baju di ramayana tidak sebanding sama kualitas baju nya .,negative,negative,0.7354141,0.010169423,0.2544165
+model baju yang ada di matahari tidak sebagus model baju di ramayana .,negative,negative,0.9992669,0.0003821286,0.00035093006
+"sudah harga mahal , tidak enak pula makanan nya , tidak mau lagi deh ke restoran itu .",negative,negative,0.9994178,0.00022392394,0.00035819886
+"anak muda zaman sekarang cuma mikirin tenar , enggak mikir buat masa depan .",negative,negative,0.997471,0.0022041176,0.0003250004
+bodoh banget itu bocah tidak punya otak mengajak jokowi berantem .,negative,negative,0.99954104,0.00027759254,0.00018135978
+sinyal xl jelek banget di sini .,negative,negative,0.9995602,0.00023243505,0.00020734845
+"indosat bagus iklan nya doang , tapi kualitas nya nol .",negative,negative,0.99934965,0.0003772387,0.0002730128
+sumpah ya kesel banget melihat orang yang sok tahu kayak anies .,negative,negative,0.9995596,0.00024178419,0.00019866048
+"barang-barang di informa biasa saja , tapi harga mahal banget .",negative,negative,0.9995109,0.00022240538,0.00026669004
+"handphone samsung jelek , gampang rusak .",negative,negative,0.99958986,0.00022549272,0.00018470766
+"hai prabowo , daripada malu mending tidak usah naik jadi presiden tahun ini .",negative,negative,0.998293,0.001427248,0.00027974488
+"pengecut dia itu , cuma bisa nantangin dari belakang saja .",negative,negative,0.99945647,0.00033723674,0.0002063143
+"aku tidak suka sama cowok yang bisa dance , tidak maco .",negative,negative,0.9994772,0.00025308566,0.00026972502
+"sebenarnya gue benci banget sih sama orang yang kalau lagi diajak ngobrol dia tidak mau lihat muka kita , tidak sopan .",negative,negative,0.9995578,0.00020939593,0.00023277654
+di antara mata kuliah yang ada gue paling tidak suka sama statistika .,negative,negative,0.9995454,0.0002194281,0.00023506898
+orang yang pakai kacamata itu terlihat cupu .,negative,negative,0.99952674,0.00031823895,0.0001550421
+"apa bagus nya ya itu acara l - men , jijik gue sih liat nya .",negative,negative,0.9995388,0.00024190715,0.00021940675
+sinetron di indonesia mana ada yang bagus .,negative,positive,0.13103427,0.0121464925,0.8568192
+"odol pepsodent menurut gue terlalu pedas , gue enggak suka .",negative,negative,0.9995209,0.00023771728,0.00024139468
+gue enggak suka anggun jadi duta shampoo .,negative,negative,0.99946266,0.00034324283,0.00019403045
+kesian sheila on 7 tenggelem sekarang .,negative,negative,0.996689,0.0026853033,0.0006257236
+"andhika kangen band apa kabar ya , sepertinya makin miskin saja sekarang .",negative,negative,0.9994925,0.00031914288,0.00018828946
+semua program yang ada ya kuya nya tidak pernah berfaedah .,negative,negative,0.9994147,0.0003278642,0.0002575078
+"harus nya orang indonesia itu banyak cari ilmu , bukan malah banyak cari masalah .",negative,negative,0.9991002,0.0006423894,0.00025742015
+its tidak ada apa-apa nya kalau dibandingkan itb .,negative,negative,0.998882,0.0007701221,0.0003479193
+"sekarang makin banyak orang yang nga ku islami , tapi akhlak kagak dijaga , selalu merasa jadi orang paling benar .",negative,negative,0.99933773,0.00041417382,0.0002480206
+gue enggak suka itu sama orang-orang yang pakai alasan agama buat menang di dunia politik .,negative,negative,0.9995098,0.00029865556,0.00019143963
+"kesal dah sama habib rizieq , malu - maluin saja bisa nya .",negative,negative,0.99955255,0.00025677253,0.00019063089
+"tidak suka sama laptop merek acer , cepat rusak , kakak .",negative,negative,0.9995436,0.00023504344,0.00022128074
+harga telepon genggam vivo y71 kemahalan padahal telepon genggam nya tidak bagus-bagus amat .,negative,negative,0.999564,0.00021119718,0.0002248474
+"tidak pernah suka sama handphone zenfone , alay .",negative,negative,0.9995214,0.00025414026,0.00022444062
+"kamera zenfone selalu jelek kalau dipakai di tempat remang-remang , tidak profesional .",negative,negative,0.99954575,0.00021478363,0.00023941933
+"di antara olah raga yang ada , gue paling tidak suka sepak bola .",negative,negative,0.99951637,0.00026886523,0.00021478755
+"dulu pernah mencoba belajar renang , tapi tenggelam , terus sekarang tidak mau lagi deh gue renang , trauma , seram .",negative,negative,0.9995401,0.00024105517,0.00021890084
+"sebenarnya kelebihan makan di upnormal itu karena disediakan banyak mainan , nongkrong jadi lebih seru .",positive,positive,9.4971045e-05,0.0001705572,0.99973446
+"gue paling suka sama indomie cabe hijau , terbaik .",positive,positive,7.256544e-05,0.0001913105,0.99973613
+"kalau suruh milih , gue lebih suka belanja di shopee , pelayanan nya nomor 1 .",positive,positive,9.8691446e-05,0.0004015413,0.9994998
+"kalau mau kirim barang ke luar negeri , menurut gue dil sudah paling enak .",positive,positive,9.5554955e-05,0.00016496661,0.99973947
+gue bersyukur jokowi bakal jadi presiden selama sepuluh tahun .,positive,positive,6.451037e-05,0.00048751192,0.999448
+"senang banget liat sandi maju cawapres , untuk yakin gue bakal milih dia .",positive,positive,7.337718e-05,0.00036346307,0.99956316
+"kalau mau karaoke enak , lu datang saja ke studio karaoke , harga nya juga terjangkau banget .",positive,positive,9.068227e-05,0.00014703163,0.99976224
+"xiamo sudah paling enak sih , kualitas nya mantap , harga nya juga kejangkau .",positive,positive,8.614057e-05,0.00014611686,0.9997677
+banyak nilai positif yang bisa diambil dari jokowi .,positive,positive,5.9301194e-05,0.0009659554,0.9989748
+gue suka banget matematika dari dulu karena mengasah otak jadi cerdas .,positive,positive,6.576663e-05,0.00027128853,0.9996629
+"jam tangan switch selalu kasih model yang terkini , pilihan warna nya juga bagus-bagus .",positive,positive,6.9333175e-05,0.00024556546,0.99968505
+"kalau diperhatikan , perkembangan film di indonesia makin berkembang , gue suka itu .",positive,positive,8.945133e-05,0.00029608078,0.99961436
+"film horor indonesia patut diacungin jempol , konsep nya sudah hampir setara sama film horor luar negeri .",positive,positive,0.00024354925,0.0002540974,0.9995023
+"asli ya gue suka banget sama alur cerita film kafir , sederhana , tapi dapat makna nya .",positive,positive,8.1517705e-05,0.00022392935,0.9996946
+cinta banget sama iko uwais apalagi kalau lagi main film .,positive,positive,7.14547e-05,0.00025561155,0.9996729
+"kangen deh sama prabowo , semoga beliau jadi presiden deh ya dua tahun lagi .",positive,positive,8.598159e-05,0.00035602608,0.9995579
+recheese nabati yang keju enak banget .,positive,positive,8.8258916e-05,0.00015029966,0.9997614
+"kalau ingin menghilangkan haus pakai minuman super duper segar , mending beli hydrococo .",positive,neutral,0.0021979236,0.9948198,0.0029822658
+tidak tahu kenapa gue senang banget bisa tinggal di jakarta .,positive,positive,0.00022098173,0.00028007186,0.99949884
+"menurut gue , bali itu pulau tercantik yang ada di indonesia .",positive,positive,0.00015683724,0.0037744879,0.9960686
+yang gue suka dari indonesia adalah budaya nya yang kental banget .,positive,positive,8.413547e-05,0.00017042235,0.9997454
+"indonesia itu seperti banget sama seni dan budaya nya , syukurlah gue dilahirkan di indonesia , jadi bisa banyak belajar tentang indah nya perbedaan .",positive,positive,9.725557e-05,0.00021696978,0.99968576
+"tidak pernah tidak suka sama suara once , paling suka waktu dia nyanyi dealova , dalem banget , nusuk ke hati .",positive,positive,0.003662758,0.0006763952,0.99566084
+lagu-lagu indie itu selalu enak didenger .,positive,positive,7.0758666e-05,0.00031857786,0.9996107
+genre musik paling asik menurut aku sih jazz .,positive,positive,8.2934e-05,0.00019619557,0.9997209
+"kalau ditanya kualitas lirik lagu terbaik di indonesia , gue bakal jawab lirik lagu nya ebiet tidak ade belum ada yang bisa bandingkan .",positive,positive,6.921344e-05,0.0007922472,0.9991385
+"buat indonesia apa sih yang tidak , gue rela deh kayak pahlawan zaman dulu yang sampai mengorbankan nyawa .",positive,negative,0.9992828,0.00037742252,0.00033991795
+sebenarnya nilai di dalam pancasila itu sudah sesuai banget sama cita-cita masyarakat indonesia . pancasila sangat meninggikan kepentingan bersama . karena itu gue sangat cinta dengan pancasila dan indonesia .,positive,positive,8.269236e-05,0.0001979884,0.9997193
+"aku dukung banget kerja sama antara jokowi sama dengan ruf amin , insyaallah indonesia bisa lebih baik ke depan nya kalau sama mereka .",positive,positive,0.00010045214,0.00022810411,0.99967146
+gue paling suka tisu merek paseo karena lembut banget .,positive,positive,6.304449e-05,0.00023330236,0.9997036
+laptop lenovo nomor 1 sih buat gue .,positive,positive,0.00015391498,0.0015711362,0.99827504
+cemilan terenak menurut gue itu adalah kacang kuaci merek rebo .,positive,positive,0.0002519816,0.012335465,0.98741245
+"mouse logitech lucu-lucu desain nya , hampir semuanya gue suka .",positive,positive,6.840578e-05,0.00029362278,0.99963796
+"lagu nya richard marx selalu syahdu , enak didengar berulang-ulang .",positive,positive,6.6744295e-05,0.00021688189,0.99971634
+karya anak bangsa indonesia di bidang teknologi selalu membanggakan .,positive,positive,6.307336e-05,0.0008069138,0.99912995
+salut banget sih sama pemimpin yang selalu bisa melihat poin plus yang ada di diri orang-orang di sekitar nya .,positive,positive,7.980381e-05,0.00023729073,0.9996829
+"bangga deh sama jokowi , maju terus , pak .",positive,positive,8.119513e-05,0.00023329191,0.9996855
+"tidak usah ditanya kehebatan jokowi apa , semua juga bisa dilakukan sama bapak presiden terkuat satu itu .",positive,positive,9.2578965e-05,0.00042284667,0.99948454
+gue lebih milih makan di restoran yang bersih dan makanan nya enak kayak di ampera .,positive,positive,0.0001520455,0.00017064702,0.9996773
+"banyak ya yang bisa dibanggakan dari seorang habibie , cerdas iya , rendah hati pula .",positive,positive,0.0013528517,0.0018803529,0.9967668
+"pelayanan bank bni selalu memuaskan , ramah-ramah banget orang nya .",positive,positive,7.37593e-05,0.00025967634,0.9996666
+bca keren sih karena sekarang sudah bisa medeteksi identitas orang cuma dengan ngedenger suara nya .,positive,positive,0.0001705998,0.0004287928,0.9994006
+"salut sama anak its , bisa bikin robot canggih dengan biaya yang tidak berlebihan .",positive,positive,8.431774e-05,0.00025868588,0.9996569
+paling suka sama orang yang tidak pernah mengeluh kalau lagi kerja .,positive,positive,9.072794e-05,0.0002424775,0.9996668
+"gue dari dulu selalu suka momogi , rasanya ketagihan banget .",positive,positive,8.067287e-05,0.00017135334,0.99974793
+"indomie sih enggak usah ditanya lagi , naik gunung cuma bawa indomie saja sudah cukup buat gue , sudah bisa melengkapi kebahagiaan . indomie mantap .",positive,positive,7.94876e-05,0.00015940552,0.99976104
+"tidak pernah kecewa sama model sepatu nike , selalu elegan .",positive,positive,7.214751e-05,0.00021146404,0.99971646
+"samsung galaxy a6 memang asik banget sih , setimpal banget beli itu hp .",positive,positive,6.995665e-05,0.00022109735,0.99970895
+bangga dan salut buat dokter yang rela tidak dibayar buat turun jangankan korban gempa di lombok .,positive,positive,8.3532475e-05,0.00029697985,0.9996195
+"sandy shandoro tidak pernah gagal bikin gue merinding , dewa banget suara nya .",positive,positive,0.0005729306,0.0009836517,0.9984434
+"kalau disuruh milih antara koi sama chatime , mending koi ke mana-mana , harga murah , rasa juara .",positive,positive,0.00010101635,0.00019493837,0.99970394
+"salut sama rk , gue yakin jawa barat bakal juara .",positive,positive,6.892253e-05,0.0002641494,0.9996669
+"di antara penyanyi rock yang ada , gue paling suka bryan adams .",positive,positive,7.545097e-05,0.00038819297,0.9995364
+gue cuma mau dipimpin sama jokowi .,positive,negative,0.7927384,0.19843428,0.0088273315
+kopi paling enak menurut gue torabika .,positive,positive,7.8683646e-05,0.00017701137,0.99974436
+gila sih rasa iga bakar di iga bakar si jangkung terbaik parah .,positive,positive,0.046146672,0.0017431248,0.95211023
+bandung itu kota paling nyaman buat ditempatkan .,positive,positive,7.0447684e-05,0.00034610412,0.9995834
+"distro baju di bandung ternyata bagus-bagus deh , harga nya juga sesuai .",positive,positive,7.8509445e-05,0.00017716856,0.99974424
+"kalau mau jalan-jalan melihat pulau paling cantik , datang saja ke pulau saumlaki yang ada di maluku .",positive,positive,0.00018223398,0.026160916,0.9736569
+aku bangga jadi anak indonesia .,positive,positive,7.3386596e-05,0.0002350865,0.9996915
+salut deh sama keberanian bu susi .,positive,positive,6.925739e-05,0.00044583567,0.9994849
+"panutan banget bu sri mulyani , otak nya cerdas luar biasa .",positive,positive,0.00021235671,0.000664702,0.9991229
+"suka banget sama desain toko pedia , bikin mata segar .",positive,positive,6.692504e-05,0.00020084875,0.9997322
+"gue senang banget belanja di shopee , banyak promo nya .",positive,positive,6.3526975e-05,0.00024216756,0.99969435
+"kalau mau beli keperluan perawatan kulit , the body stop direkomendasikan banget , sih .",positive,positive,8.758239e-05,0.00021168144,0.9997008
+fasilitas di hotel santika memang terbaik .,positive,positive,7.3646224e-05,0.0002081002,0.99971825
+alun-alun bandung nyaman banget buat nongkrong-nongkrong sama keluarga atau teman .,positive,positive,8.2538354e-05,0.00016828801,0.9997491
+"aku seneng banget sama desain interior cgv , beda sama bioskop-bioskop lain .",positive,positive,7.728382e-05,0.0001848852,0.9997379
+ayam sama kentang mcd tidak ada yang bisa mengalahkan .,positive,negative,0.99899167,0.0006701669,0.00033818436
+mocha float kfc itu minuman terenak yang pernah gue rasain .,positive,positive,8.950584e-05,0.00034017826,0.9995703
+mal terasik di bandung menurut gue pvj sih .,positive,negative,0.94482064,0.051325437,0.0038539155
+semua rasa ayam di wingstop gue suka .,positive,positive,8.151785e-05,0.0002869357,0.9996315
+indomie goreng rasa rendang rasanya enak banget . enak banget !,positive,positive,8.835758e-05,0.00013758251,0.99977416
+"tempat direkomendasikan buat beli barang elektronik itu bec , di sana banyak pilihan .",positive,positive,9.092811e-05,0.0031258985,0.99678314
+keren pemain-pemain bola di indonesia makin punya skill .,positive,positive,6.821388e-05,0.00042502556,0.9995067
+"kalau mau indonesia maju , pemimpin itu harus peka sama kebutuhan negara .",neutral,neutral,0.17927593,0.5830696,0.23765446
+di indonesia lagi banyak bencana .,neutral,negative,0.9993218,0.00050471054,0.00017347689
+kata nya lagi banyak promo di shopee .,neutral,neutral,0.00016567274,0.99923897,0.00059536914
+gojek fitur nya makin banyak .,neutral,neutral,0.00046603972,0.72820735,0.27132666
+prabowo sama sandi maju jadi capres dan cawapres indonesia tahun 2019 .,neutral,neutral,0.0001388799,0.9995716,0.00028951655
+jokowi milih dengan ruh amin jadi cawapres nya .,neutral,positive,0.00024130831,0.0064194975,0.9933391
+hotel bintang 5 yang ada di bogor salah satu nya hotel salak .,neutral,positive,0.000376491,0.18547282,0.8141507
+"di bogor itu ada lima mal yang bisa didatangkan , salah satu nya botani square .",neutral,neutral,0.00017832642,0.9977463,0.0020753639
+sekarang transmart buka juga di bogor .,neutral,neutral,0.00016791679,0.9994941,0.0003379781
+kata nya di pasteur bakal dibangun transmart yang kayak di buah batu itu .,neutral,neutral,0.000473797,0.9991289,0.0003972867
+bogor memang suka macet tiap akhir pekan . melelahkan .,negative,negative,0.9994993,0.00025889114,0.0002417544
+car free hari di jalan sudirman bogor sudah tidak ada .,neutral,neutral,0.00054491236,0.99927586,0.00017928975
+"kalau di hari sabtu sama minggu , banyak warga bogor yang lari keliling kebun raya .",neutral,neutral,0.00039009826,0.99936897,0.00024090843
+di istana bogor itu dipelihara banyak rusa tutul peninggalan penjajah kata nya sih .,neutral,neutral,0.006492403,0.9928987,0.00060892326
+kemajuan teknologi di indonesia makin ke sini makin berkembang .,neutral,neutral,0.00023719874,0.972493,0.027269779
+"kemampuan memahami bacaan tiap orang itu beda-beda , ada yang sekali baca sudah paham , ada juga yang butuh berkali-kali baca dulu baru paham .",neutral,neutral,0.3845527,0.43317962,0.18226771
+bali punya banyak pulau yang bisa dikunjungi .,neutral,neutral,0.00012274693,0.99934644,0.0005307681
+wortel mengandung vitamin a yang bisa jaga kesehatan mata .,neutral,neutral,0.00012454392,0.99751616,0.0023592804
+jangan lupa minum air mineral 8 -- 10 gelas per hari nya .,neutral,neutral,0.0001851498,0.99874264,0.0010722891
+sekarang lagi musim durian .,neutral,neutral,0.056147806,0.93839544,0.005456746
+youngle nya setelah berantem sama penggemar kpop .,neutral,negative,0.9896606,0.009901921,0.000437406
+belakangan ini sudah terjadi dua kali gempa di lombok .,neutral,neutral,0.00026442023,0.9995685,0.0001670065
+kabar tenggelam nya kami sinar bangun di danau toba sudah tidak pernah terdengar lagi .,neutral,neutral,0.22687125,0.7716252,0.0015034801
+jumlah korban tenggelam nya kami sinar bangun itu kurang lebih 160 - an orang .,neutral,neutral,0.005663027,0.9941596,0.00017744607
+sudah hampir 350 orang yang meninggal karena gempa di lombok kemarin .,neutral,neutral,0.00047415262,0.9993868,0.00013909065
+tukang bubur naik haji sudah stop produksi .,neutral,neutral,0.09494107,0.904556,0.00050296227
+ada satu relawan di lombok yang meninggal dunia .,neutral,neutral,0.0003966895,0.9994568,0.00014647288
+bikin puisi bisa bikin hati yang tadinya banyak masalah jadi lebih tenang .,positive,positive,7.511314e-05,0.0013675089,0.9985574
+kalau lapar ya baiknya makan .,neutral,neutral,0.0009944068,0.9980574,0.0009481653
+kerja dari pagi sampai pagi lagi itu cuma bakal menyiksa diri sendiri . jadi tidak usah berlebihan kalau soal kerjaan .,neutral,negative,0.99924845,0.00039998858,0.00035155265
+perempuan yang malang itu sekarang sudah tutup usia .,neutral,negative,0.9993055,0.0005164309,0.00017814596
+cerita si kancil itu identik dengan kecerdikan seorang kancil menyelesai masalah yang ada di hadapan nya .,neutral,positive,0.0025562812,0.13448152,0.8629622
+kalau mau beli obat-obatan datang saja ke kimia farma karena di sana lengkap dan harga terjangkau .,positive,positive,7.762782e-05,0.00032554587,0.9995969
+buah mangga yang kemarin gue lihat di pohon kayak nya sudah dimakan sama kelelawar .,neutral,neutral,0.22980951,0.7667529,0.0034376017
+semua perempuan suka dikasih bunga atau puisi sama pacar nya .,positive,neutral,0.0011803261,0.94694287,0.05187681
+tidur yang cukup tiap hari nya bisa bikin badan segar .,neutral,positive,7.322336e-05,0.00033924883,0.9995876
+baiknya orang yang dikasih kekuasaan di indonesia itu adalah orang yang paling tahu apa yang dibutuhkan sama rakyat .,neutral,positive,0.2256427,0.027402049,0.7469553
+sandiaga uno salah satu orang terkaya di indonesia .,neutral,neutral,0.00010116179,0.99880314,0.0010956924
+di bandung banyak tempat yang bisa didatangkan buat wisata sama keluarga yang tempat nya bagus-bagus .,positive,positive,8.486252e-05,0.00015599991,0.99975914
+indonesia punya banyak banget suku yang beragam budaya nya dan itu mencerminkan kalau negara kita sangat kaya .,positive,positive,0.0001759946,0.0003861138,0.99943787
+kalau jadi pemimpin itu harus bisa adil .,neutral,positive,0.020236934,0.025849687,0.95391345
+jadi pemimpin di indonesia itu banyak tantangan nya .,neutral,neutral,0.100763075,0.60305303,0.29618385
+salah satu tempat yang banyak didatangkan di bogor itu kebun raya bogor .,neutral,neutral,0.00017454613,0.9992048,0.00062066264
+"di sekitar istana bogor , kita bisa kasih makan rusa langsung kalau rusa-rusa nya lagi dikeluarkan .",neutral,neutral,0.0014847978,0.94792414,0.050591048
+kemarin aku setelah nyobain kopi nya warung kopi nako .,neutral,neutral,0.00013346992,0.9980185,0.0018479953
+kata nya tidur yang baik itu minimal enam jam sehari .,neutral,neutral,0.00030058133,0.9991235,0.0005759129
+indonesia itu ada di benua asia .,neutral,neutral,0.00025081137,0.9994548,0.00029443702
+salah satu kegemaran anak remaja indonesia sekarang adalah mendengar kpop .,neutral,neutral,0.00048402237,0.7414348,0.25808117
+melihat warna hijau bisa bikin mata jadi lebih santai .,positive,positive,9.687361e-05,0.01689633,0.9830068
+bondan winarno yang suka bilang maknyus sekarang sudah tiada .,neutral,positive,0.00014177024,0.0005727798,0.9992855

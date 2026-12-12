@@ -1,0 +1,109 @@
+text,label,tfidf,bert,case
+biasanya pesan tiket pesawat lancar-lancar saja . terakhir beli tiket kereta eksekutif untuk 6 orang sudah ditransfer sebelum waktu berakhir tetapi cek order pemesanan kadaluarsa . menyebalkan !,negative,neutral,negative,only IndoBERT right
+"sudah hampir 3 bulan ini , pengembalian dana dana tidak balik , 2 kali dapat notifikasi email berisi pengembalian dana dana sudah dikembalikan , tapi kenyataan tidak ada dana yang masuk ke rekening saya . dua kali juga suruh upload mutasi rekening , telpon pelayanan pelanggan cuma bilang mengikuti naik saja sampai sekarang dana tidak balik .",negative,neutral,negative,only IndoBERT right
+"gua enggak suka cara pelatih timnas u16 yang melarang pemain nya diwawancara sama teman-teman media . di luar sana , justru pemain muda diajari public speaking baik di depan media maupun di depan rakyat . harus nya pelatih atau manager cukup membatasi apa yang tidak boleh dishare ke media .",negative,positive,negative,only IndoBERT right
+"takdir politik ahy belum bisa ikut kontestasi pilpres 2019 - 2024 . walaupun ahy legowo , kami tetap kecewa .",negative,neutral,negative,only IndoBERT right
+"kecewa sama iphone8 , kalah politik dengan samsung .. saat nya hijrah ke samsung iphone 8 iphone x",negative,neutral,negative,only IndoBERT right
+"dua kali sudah teman saya bookingkan tiket lewat aplikasi ini bagus-bagus saja . tidak sampai 2 mnit , kode booking nya langsung dikirimkan . mantap .",positive,negative,positive,only IndoBERT right
+"melahirkan di rs hermina jatinegara sangat direkomendasikan . fasilitas lengkap , seperti fetotermal , perina , nicu , klinik tumbuh kembang , senam hamil , dan pmo . selain itu , hermina juga sangat pro asi dan imd . ditambah lagi semua kamar itu rooming in dengan bayi nya .",positive,negative,positive,only IndoBERT right
+saya dukung ahok itu tidak ada hubungan nya dengan etnis dia atau agama ahok . bahkan saya tak tahu agama dia apa . saya dukung ahok karena saya suka fenomena baru dalam pemerintahan yang inovatif bersih dan banyak terobosan terobosan yang ia kerjakan dalam membangun pemerintahan .,positive,negative,positive,only IndoBERT right
+"kata dosen ku budaya korea itu kalau ada orang yang sudah baik sama mereka walaupun cuma sekali , mereka bakal balas kebaikan itu lebih banyak . maka dari itu mereka kalau memberi itu suka tidak muluk-muluk . seneng deh sama mereka .",positive,negative,positive,only IndoBERT right
+"xiaomi . karena gue pakai xiaomi sekarang , sebelumnya oppo f1 . lebih suka xiaomi saja , baterai nya kuat . gue puas banget sih dengan xiaomi .",positive,negative,positive,only IndoBERT right
+"temen gue telepon genggam nya xiaomi yang 2 juta saja masih kembali . pas gue tanya kenapa dia beli itu padahal bisa saja di beli iphone , dia jawab karena dia suka karena spek nya . melebih iphone yang lo pandang ricuh itu .",positive,negative,positive,only IndoBERT right
+masyarakat papua dipastikan akan mendukung memilih jokowi saat pilpres 2019 karena masyarakat papua merasakan hasil pembangunan yang dicapai di era terima kasih pak,positive,neutral,positive,only IndoBERT right
+terima kasih kepada anies baswedan dan diego uno atas komitmen nya untuk tidak meninggalkan jabatan gubernur dan wakil gubernur selama 5 tahun . saya bangga memilih kalian .,positive,neutral,positive,only IndoBERT right
+haha . yang baru-baru sih sudah tidak begitu terlihat absurd nya . yang rog baru malah logo mata doang keren jadi nya . lenovo legion yang baru malah lebih-lebih lagi elegan nya . kalau saya pribadi sih suka .,positive,negative,positive,only IndoBERT right
+"ultra milk ini luv banget ya . sekali nya ngeluarin flavor baru , dua-dua nya favorit ku . tapi ku lebih sayang sama yang karamel sih .",positive,negative,positive,only IndoBERT right
+"dulu saya haus , setelah ke indomaret dan membeli big cola haus saya hilang , gila rasanya enak banget . sejak saat itu jadi keterusan suka minumkan big cola .",positive,negative,positive,only IndoBERT right
+"bca keren banget sih pelayanan nya . selain itu , dia mikirin karyawan nya banget . setiap hari saja karyawan nya dapat cemilan popcorn . salut sama pemimpinan nya . bukan cuma mikirin kenyamanan pelanggan , tapi juga karyawan .",positive,negative,positive,only IndoBERT right
+oppo f7 menurut gue mantap banget sih . mulai dari kamera depan nya yang bersih . terus layar nya penuh display pakai gorilla glass 5 . lalu kamera belakang nya naik tingkat banget dari yang sebelumnya . tidak menyesal gue beli ini hp .,positive,negative,positive,only IndoBERT right
+lebih enak lagi kalau nasi padang oreo momogi chocolatos . terus semua itu di campur di aduk pakai tangan ? baru dimakan . enak banget .,positive,negative,positive,only IndoBERT right
+terima kasih atas saran yang kamu berikan kak . kami akan selalu berusaha untuk meningkatkan pelayanan kami untuk pengalaman belanja yang lebih menyenangkan ya .,positive,neutral,positive,only IndoBERT right
+"hai kak , terima kasih atas masukan kamu ya . saran kamu sangat berharga bagi kami . kami akan berupaya meningkatkan performa aplikasi dan pelayanan kami untuk pengalaman jual - beli yang selalu menyenangkan untuk kamu dan semua sobat shopee ya kak :",positive,neutral,positive,only IndoBERT right
+"harus belanja di shopee karena shopee itu memberikan bukti pelayanan yang baik , bukan sekadar janji doang , seperti mantan itu",positive,negative,positive,only IndoBERT right
+"senang sekali gue dengan pelayanan komplain di , di saat penjual tidak menggubris , tokopedia memberikan solusi dengan cepat , pasti nya dengan investigasi yang tidak berlarut-larut . ya walau harus berakhir dengan pengembalian dana dana . jadi gue tidak pernah bosan buat belanja di tokopedia .",positive,negative,positive,only IndoBERT right
+"kemarin itu pertama kalinya mencoba fatmilo yang white milo . demi apa pun itu enak banget sih ampun aku itu tidak bisa berkata-berkata lagi ! enak banget , selera gue bangetlah !",positive,negative,positive,only IndoBERT right
+"ada yang suka makanin milo bubuk langsung dari saset nya tidak ? iya , sama . memang enak banget gimana gitu sih rasanya . gue bisa setelah lima bungkus sendiri .",positive,negative,positive,only IndoBERT right
+"wuih , ada yang baru di aplikasi nih . sekarang bisa pesan tiket bus ? mantap !",positive,negative,positive,only IndoBERT right
+"terima kasih , pelayanan mantap nih . pengembalian dana cair kurang dari 12 jam ! rekomendasi banget traveloka !",positive,negative,positive,only IndoBERT right
+mantap . terima kasih atas proses pengembalian dana yang cepat . waktu maksimal 90 hari tapi baru satu hari sudah ditransfer . 2 thumbsup,positive,neutral,positive,only IndoBERT right
+"keren air asia . setelah malaysia , indonesia , thailand , filipina , jepang dan india , bakal ada air asia vietnam dan air asia china .",positive,neutral,positive,only IndoBERT right
+"mantap bu saya juga akan ikut ke pantai bu . biar laut kita bersih , kalau kotor nanti malah ditenggelamkan dengan bu susi . hehehe .",positive,negative,positive,only IndoBERT right
+kebiasaan paling keren dari tiki / jne adalah langsung memberi laporan kalau yang menerima paket tidak ada di tempat tanpa telepon dulu ke si penerima . mantap !,positive,negative,positive,only IndoBERT right
+"samsung , panasonic , sharp dan berbagai produsen lainnya telah memasarkan berbagai macam jenis mesin cuci dengan fungsi yang beragam .",neutral,positive,neutral,only IndoBERT right
+hari ini rshs berusia 89 tahun .,neutral,negative,neutral,only IndoBERT right
+"gelaran jateng wow 2018 telah usai pada 31 maret lalu . dari pelaksanaan selama dua bulan penuh , kegiatan ini telah meningkatkan hunian hotel mendatangkan ribuan kunjungan wisatawan mancanegara ke jawa tengah .",positive,neutral,positive,only IndoBERT right
+presiden harapkan menpar ri dan menko untuk mengajak pelaku pariwisata baik hotel maupun maskapai penerbangan untuk juga diajak memberikan informasi mempromosikan wisata di indonesia khusus nya bali .,neutral,positive,neutral,only IndoBERT right
+"beberapa fungsi layanan kami membutuhkan pendaftaran akun dengan memilih identifikasi pengguna id pengguna dan kata sandi unik , serta memberikan informasi pribadi tertentu . apabila anda memilih id pengguna yang dianggap tidak sopan atau tidak pantas oleh shopee atas kebijakan nya sendiri , shopee berhak untuk menangguhkan atau mengakhiri akun anda .",neutral,positive,neutral,only IndoBERT right
+"sebuah musibah baru saja menimpa kampung adat megalitikum gurusina di bajawa , flores . kebakaran hebat yang terjadi pada senin 13 / 8 sore hampir menghanguskan seluruh kampung . total 27 dari 33 rumah adat yang ada habis dilalap api bersama semua cerita dan sejarah nya .",neutral,negative,neutral,only IndoBERT right
+"nyesel deh beli baju di toko tadi , kualitas nya murahan banget .",negative,positive,negative,only IndoBERT right
+model baju yang ada di matahari tidak sebagus model baju di ramayana .,negative,neutral,negative,only IndoBERT right
+semua program yang ada ya kuya nya tidak pernah berfaedah .,negative,positive,negative,only IndoBERT right
+"tidak pernah suka sama handphone zenfone , alay .",negative,positive,negative,only IndoBERT right
+"sebenarnya kelebihan makan di upnormal itu karena disediakan banyak mainan , nongkrong jadi lebih seru .",positive,negative,positive,only IndoBERT right
+gue bersyukur jokowi bakal jadi presiden selama sepuluh tahun .,positive,negative,positive,only IndoBERT right
+gue suka banget matematika dari dulu karena mengasah otak jadi cerdas .,positive,negative,positive,only IndoBERT right
+"kalau diperhatikan , perkembangan film di indonesia makin berkembang , gue suka itu .",positive,negative,positive,only IndoBERT right
+"film horor indonesia patut diacungin jempol , konsep nya sudah hampir setara sama film horor luar negeri .",positive,negative,positive,only IndoBERT right
+"asli ya gue suka banget sama alur cerita film kafir , sederhana , tapi dapat makna nya .",positive,negative,positive,only IndoBERT right
+"menurut gue , bali itu pulau tercantik yang ada di indonesia .",positive,neutral,positive,only IndoBERT right
+"indonesia itu seperti banget sama seni dan budaya nya , syukurlah gue dilahirkan di indonesia , jadi bisa banyak belajar tentang indah nya perbedaan .",positive,negative,positive,only IndoBERT right
+sebenarnya nilai di dalam pancasila itu sudah sesuai banget sama cita-cita masyarakat indonesia . pancasila sangat meninggikan kepentingan bersama . karena itu gue sangat cinta dengan pancasila dan indonesia .,positive,negative,positive,only IndoBERT right
+laptop lenovo nomor 1 sih buat gue .,positive,neutral,positive,only IndoBERT right
+karya anak bangsa indonesia di bidang teknologi selalu membanggakan .,positive,neutral,positive,only IndoBERT right
+"tidak usah ditanya kehebatan jokowi apa , semua juga bisa dilakukan sama bapak presiden terkuat satu itu .",positive,negative,positive,only IndoBERT right
+bca keren sih karena sekarang sudah bisa medeteksi identitas orang cuma dengan ngedenger suara nya .,positive,negative,positive,only IndoBERT right
+gila sih rasa iga bakar di iga bakar si jangkung terbaik parah .,positive,negative,positive,only IndoBERT right
+"kalau mau jalan-jalan melihat pulau paling cantik , datang saja ke pulau saumlaki yang ada di maluku .",positive,negative,positive,only IndoBERT right
+"kalau mau beli keperluan perawatan kulit , the body stop direkomendasikan banget , sih .",positive,negative,positive,only IndoBERT right
+"tempat direkomendasikan buat beli barang elektronik itu bec , di sana banyak pilihan .",positive,negative,positive,only IndoBERT right
+"kalau mau indonesia maju , pemimpin itu harus peka sama kebutuhan negara .",neutral,negative,neutral,only IndoBERT right
+sekarang transmart buka juga di bogor .,neutral,negative,neutral,only IndoBERT right
+kata nya di pasteur bakal dibangun transmart yang kayak di buah batu itu .,neutral,negative,neutral,only IndoBERT right
+car free hari di jalan sudirman bogor sudah tidak ada .,neutral,negative,neutral,only IndoBERT right
+"kalau di hari sabtu sama minggu , banyak warga bogor yang lari keliling kebun raya .",neutral,negative,neutral,only IndoBERT right
+di istana bogor itu dipelihara banyak rusa tutul peninggalan penjajah kata nya sih .,neutral,negative,neutral,only IndoBERT right
+"kemampuan memahami bacaan tiap orang itu beda-beda , ada yang sekali baca sudah paham , ada juga yang butuh berkali-kali baca dulu baru paham .",neutral,negative,neutral,only IndoBERT right
+jangan lupa minum air mineral 8 -- 10 gelas per hari nya .,neutral,negative,neutral,only IndoBERT right
+sekarang lagi musim durian .,neutral,negative,neutral,only IndoBERT right
+belakangan ini sudah terjadi dua kali gempa di lombok .,neutral,negative,neutral,only IndoBERT right
+jumlah korban tenggelam nya kami sinar bangun itu kurang lebih 160 - an orang .,neutral,negative,neutral,only IndoBERT right
+kalau lapar ya baiknya makan .,neutral,positive,neutral,only IndoBERT right
+kalau mau beli obat-obatan datang saja ke kimia farma karena di sana lengkap dan harga terjangkau .,positive,neutral,positive,only IndoBERT right
+buah mangga yang kemarin gue lihat di pohon kayak nya sudah dimakan sama kelelawar .,neutral,negative,neutral,only IndoBERT right
+indonesia punya banyak banget suku yang beragam budaya nya dan itu mencerminkan kalau negara kita sangat kaya .,positive,negative,positive,only IndoBERT right
+jadi pemimpin di indonesia itu banyak tantangan nya .,neutral,negative,neutral,only IndoBERT right
+"di sekitar istana bogor , kita bisa kasih makan rusa langsung kalau rusa-rusa nya lagi dikeluarkan .",neutral,negative,neutral,only IndoBERT right
+kemarin aku setelah nyobain kopi nya warung kopi nako .,neutral,positive,neutral,only IndoBERT right
+salah satu kegemaran anak remaja indonesia sekarang adalah mendengar kpop .,neutral,negative,neutral,only IndoBERT right
+daftar harga dispenser 2018 terbaik yang ada di blibli.com memuat banyak produk . salah satu nya adalah miyako wdp - 200 dispenser . produk ini merupakan dispenser dengan penempatan galon di bawah sehingga anda tidak perlu mengangkat galon saat akan mengisi air .,neutral,neutral,positive,only TF-IDF right
+"kami bukan dalam kapasitas menentukan jangan / nyapres , mbk .",neutral,neutral,negative,only TF-IDF right
+ada tiga tahap . pertama harus unlock bootloader terus pasang twrp terus robot deh xiaomi kamu tipe berapa ya ? soal nya suka beda gitu loh,neutral,neutral,positive,only TF-IDF right
+selamat siang . kamu bisa menggunakan tarif ramai-ramai untuk rombongan serta memanfat promo cashback dari rekanan bank seperti bank bri dan bca .,neutral,neutral,positive,only TF-IDF right
+"tidak perlu diragukan lagi , semua orang memang membenci dia , aku pun sama .",negative,negative,positive,only TF-IDF right
+sinetron di indonesia mana ada yang bagus .,negative,negative,positive,only TF-IDF right
+"kalau ingin menghilangkan haus pakai minuman super duper segar , mending beli hydrococo .",positive,positive,neutral,only TF-IDF right
+mal terasik di bandung menurut gue pvj sih .,positive,positive,negative,only TF-IDF right
+di indonesia lagi banyak bencana .,neutral,neutral,negative,only TF-IDF right
+hotel bintang 5 yang ada di bogor salah satu nya hotel salak .,neutral,neutral,positive,only TF-IDF right
+semua perempuan suka dikasih bunga atau puisi sama pacar nya .,positive,positive,neutral,only TF-IDF right
+"iya enak banget soal nya ; iya dong indomie mah teh terbaik . iya , lalu aku juga tidak suka orang yang padahal jelas-jelas dia salah dan harus nya minta maaf , tapi adem ayem saja sedangkan aku nya sudah menderita .",positive,negative,negative,both wrong
+kalau driver go jek tidak pelayanan prima meminta bungkus acar untuk mengambil saos tambahan hilang nafsu makan saya . bravo driver go jek .,positive,neutral,negative,both wrong
+"adab di media sosial itu jelas , kok . suka silakan like , mengikuti . tidak suka , unfoll / block , simpel . dan kita memiliki hak yang sama untuk melakukan nya .",neutral,negative,negative,both wrong
+"kalau tidak suka gaperlu didukung mas , dukung saja yang menurut mas daus itu bisa bawa indonesia jauh lebih baik . yang penting kita harus menomorsatukan asas etika .",neutral,negative,positive,both wrong
+"maaf ini oot . yang hape nya xiaomi , bisa bantu aku tidak . ini kalau aku lagi buka twit atau saya begitu suka menang . nah yang aku lingkarkan merah itu aplikasi yang menghilang begitu . ada yang tahu kenapa dan bagaimana cara menyembuhkan nya :",neutral,negative,negative,both wrong
+di indonesia pilihan brand smartphone kan melimpah . kalau tidak suka cara xiaomi menjalankan bisnis nya ya tinggal pilih brand lain . dibawa santai saja .,neutral,negative,positive,both wrong
+"di pesona festival pasar terapung , ada juga permainan tradisional balogo , festival kain tradisional sasirangan , kompetisi chef hotel dan restoran terbaik , festival kuliner desa banjar , lomba hias perahu jukung , lomba fotografi , dan masih banyak lagi yang lainnya .",neutral,positive,positive,both wrong
+"saat kunjungan ke hotel , menag banyak menerima apresiasi atas layanan haji tahun ini .",positive,negative,neutral,both wrong
+"buat indonesia apa sih yang tidak , gue rela deh kayak pahlawan zaman dulu yang sampai mengorbankan nyawa .",positive,negative,negative,both wrong
+gue cuma mau dipimpin sama jokowi .,positive,negative,negative,both wrong
+ayam sama kentang mcd tidak ada yang bisa mengalahkan .,positive,negative,negative,both wrong
+jokowi milih dengan ruh amin jadi cawapres nya .,neutral,positive,positive,both wrong
+youngle nya setelah berantem sama penggemar kpop .,neutral,positive,negative,both wrong
+kerja dari pagi sampai pagi lagi itu cuma bakal menyiksa diri sendiri . jadi tidak usah berlebihan kalau soal kerjaan .,neutral,negative,negative,both wrong
+perempuan yang malang itu sekarang sudah tutup usia .,neutral,negative,negative,both wrong
+cerita si kancil itu identik dengan kecerdikan seorang kancil menyelesai masalah yang ada di hadapan nya .,neutral,negative,positive,both wrong
+tidur yang cukup tiap hari nya bisa bikin badan segar .,neutral,positive,positive,both wrong
+baiknya orang yang dikasih kekuasaan di indonesia itu adalah orang yang paling tahu apa yang dibutuhkan sama rakyat .,neutral,negative,positive,both wrong
+kalau jadi pemimpin itu harus bisa adil .,neutral,positive,positive,both wrong
+bondan winarno yang suka bilang maknyus sekarang sudah tiada .,neutral,negative,positive,both wrong
